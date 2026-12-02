@@ -1,0 +1,58 @@
+# 50 large US companies across sectors, so cross-company questions are interesting
+# Tech
+AAPL
+MSFT
+NVDA
+GOOGL
+AMZN
+META
+ORCL
+CRM
+ADBE
+INTC
+AMD
+CSCO
+IBM
+DELL
+HPQ
+# Finance
+JPM
+BAC
+GS
+MS
+V
+MA
+AXP
+# Healthcare
+JNJ
+PFE
+MRK
+UNH
+ABBV
+LLY
+# Consumer
+WMT
+COST
+TGT
+HD
+NKE
+MCD
+SBUX
+KO
+PEP
+PG
+# Industrials / Energy / Auto
+BA
+CAT
+GE
+UPS
+XOM
+CVX
+TSLA
+F
+GM
+# Telecom / Media
+T
+VZ
+DIS
+NFLX
