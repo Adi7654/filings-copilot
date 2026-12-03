@@ -13,8 +13,9 @@ import pg8000.dbapi
 from ingest.config import DATABASE_URL
 
 
-def connect(url: str = DATABASE_URL):
-    u = urlparse(url)
+def connect(url: str | None = None):
+    import ingest.db as _self  # read at call time, so tests can point at a separate database
+    u = urlparse(url or _self.DATABASE_URL)
     params = parse_qs(u.query)
     ssl_context = None
     if params.get("sslmode", ["disable"])[0] in {"require", "verify-ca", "verify-full"}:
