@@ -8,6 +8,7 @@ Usage:
     python -m ingest.chunk
 """
 import json
+import re
 
 from ingest.config import CHUNK_OVERLAP_WORDS, CHUNK_WORDS, CHUNKS_PATH, PARSED_DIR
 from ingest.parse import ITEM_TITLES
@@ -34,14 +35,22 @@ def split_paragraphs(text: str, max_words: int) -> list[str]:
     return paras
 
 
+def overlap_tail(text: str, overlap: int) -> str:
+    """Last ~overlap words, trimmed to start at a sentence boundary so chunks don't open mid-sentence."""
+    if not overlap:
+        return ""
+    tail = " ".join(text.split()[-overlap:])
+    m = re.search(r"[.!?][\"\u201d)]?\s+(?=[A-Z])", tail)
+    return tail[m.end():] if m else tail
+
+
 def chunk_section(text: str, size: int = CHUNK_WORDS, overlap: int = CHUNK_OVERLAP_WORDS) -> list[str]:
     paras = split_paragraphs(text, size)
     chunks, cur = [], []
     for p in paras:
         if cur and len(" ".join(cur).split()) + len(p.split()) > size:
             chunks.append("\n\n".join(cur))
-            tail = " ".join(" ".join(cur).split()[-overlap:]) if overlap else ""
-            cur = [tail] if tail else []
+            cur = [t] if (t := overlap_tail(" ".join(cur), overlap)) else []
         cur.append(p)
     if cur:
         chunks.append("\n\n".join(cur))

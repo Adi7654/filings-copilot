@@ -59,6 +59,9 @@ def html_to_text(html: str) -> str:
     text = re.sub(r"\n{3,}", "\n\n", text)
     # Lone page numbers / "Table of Contents" links between pages
     text = re.sub(r"^\s*(\d{1,3}|table of contents)\s*$", "", text, flags=re.I | re.M)
+    # Page footers such as "Apple Inc. | 2026 Form 10-K | 6"
+    text = re.sub(r"^[^\n]{0,80}\bForm\s+10-K\b[^\n]{0,20}\|\s*\d{1,3}\s*$", "", text, flags=re.I | re.M)
+    text = re.sub(r"\n{3,}", "\n\n", text)
     return text.strip()
 
 

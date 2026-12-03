@@ -80,3 +80,18 @@ def test_running_page_headers_are_merged():
     # Repeated header lines are stripped, the real heading is kept
     assert sections["1A"].startswith("Item 1A. Risk Factors")
     assert "\nItem 1A\n" not in sections["1A"] and "PART I" not in sections["1A"]
+
+
+def test_page_footer_removed():
+    html = "<p>Tariffs could be restrictive.</p><p>Apple Inc. | 2026 Form 10-K | 6</p><p>Many of the operations.</p>"
+    text = html_to_text(html)
+    assert "Form 10-K" not in text
+    assert "Tariffs could be restrictive." in text and "Many of the operations." in text
+
+
+def test_overlap_starts_at_sentence_boundary():
+    sent = "The company relies on suppliers in many regions of the world for components."  # 14 words
+    paras = [" ".join([sent] * 8) for _ in range(5)]  # ~560 words per paragraph pair boundary
+    chunks = chunk_section("\n\n".join(paras), size=350, overlap=50)
+    for c in chunks[1:]:
+        assert c.startswith("The company"), c[:40]
