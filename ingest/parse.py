@@ -5,10 +5,14 @@ Usage:
 """
 import json
 import re
+import warnings
 
-from bs4 import BeautifulSoup
+from bs4 import BeautifulSoup, XMLParsedAsHTMLWarning
 
 from ingest.config import PARSED_DIR, RAW_DIR
+
+# Modern 10-Ks are inline-XBRL (XHTML); the HTML parser handles them fine.
+warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
 # Items we keep; these carry most of what an analyst asks about.
 ITEM_TITLES = {
@@ -62,20 +66,37 @@ def split_items(text: str) -> dict[str, str]:
     """Split filing text into {item_id: section_text}.
 
     A 10-K mentions each Item several times (table of contents, cross-references, the real
-    heading). For each item we keep the candidate span with the most words, which is almost
-    always the actual section body.
+    heading). Some filers (e.g. Microsoft) also repeat "PART I / Item 1A" as a running header
+    on every page. So:
+      1. consecutive matches of the SAME item are merged into one span (running headers);
+      2. for each item we keep the longest span, which is the actual section body;
+      3. the repeated header lines are removed from that body.
     """
     matches = list(ITEM_RE.finditer(text))
     best: dict[str, str] = {}
-    for i, m in enumerate(matches):
-        item = m.group(1).upper()
-        end = matches[i + 1].start() if i + 1 < len(matches) else len(text)
-        body = text[m.start():end].strip()
-        if len(body.split()) < MIN_SECTION_WORDS:
-            continue
-        if len(body) > len(best.get(item, "")):
+    i = 0
+    while i < len(matches):
+        item = matches[i].group(1).upper()
+        j = i + 1
+        while j < len(matches) and matches[j].group(1).upper() == item:
+            j += 1
+        end = matches[j].start() if j < len(matches) else len(text)
+        body = text[matches[i].start():end].strip()
+        if len(body.split()) >= MIN_SECTION_WORDS and len(body) > len(best.get(item, "")):
             best[item] = body
-    return {k: v for k, v in best.items() if k in ITEM_TITLES}
+        i = j
+    return {k: strip_running_headers(v, k) for k, v in best.items() if k in ITEM_TITLES}
+
+
+def strip_running_headers(body: str, item: str) -> str:
+    """Drop repeated page-header lines ("PART I", "Item 1A") after the section's first line."""
+    first, _, rest = body.partition("\n")
+    header = re.compile(
+        rf"^\s*(part\s+[iv]+\s*)?(item\s+{re.escape(item)}\s*[\.:\-–—]?\s*)?$", re.I | re.M
+    )
+    rest = header.sub("", rest)
+    rest = re.sub(r"\n{3,}", "\n\n", rest)
+    return f"{first}\n{rest}".strip()
 
 
 def parse_all() -> None:
@@ -85,13 +106,20 @@ def parse_all() -> None:
         return
     for html_path in files:
         meta = json.loads(html_path.with_suffix(".json").read_text())
-        sections = split_items(html_to_text(html_path.read_text(encoding="utf-8", errors="ignore")))
+        text = html_to_text(html_path.read_text(encoding="utf-8", errors="ignore"))
+        sections = split_items(text)
         out = {**meta, "sections": sections}
         (PARSED_DIR / f"{html_path.stem}.json").write_text(json.dumps(out))
+
+        total_words = len(text.split())
+        kept_words = sum(len(v.split()) for v in sections.values())
+        coverage = kept_words / total_words if total_words else 0
         found = ", ".join(f"{k}({len(v.split())}w)" for k, v in sections.items())
-        missing = [k for k in ("1", "1A", "7") if k not in sections]
-        flag = f"  <-- missing {missing}" if missing else ""
-        print(f"{html_path.stem}: {found}{flag}")
+        problems = [f"missing {k}" for k in ("1", "1A", "7") if k not in sections]
+        if coverage < 0.5:
+            problems.append("low coverage: sections may be split wrongly")
+        flag = f"  <-- {'; '.join(problems)}" if problems else ""
+        print(f"{html_path.stem}: {total_words}w total, {coverage:.0%} kept | {found}{flag}")
 
 
 if __name__ == "__main__":
