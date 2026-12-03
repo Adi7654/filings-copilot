@@ -95,3 +95,44 @@ def test_overlap_starts_at_sentence_boundary():
     chunks = chunk_section("\n\n".join(paras), size=350, overlap=50)
     for c in chunks[1:]:
         assert c.startswith("The company"), c[:40]
+
+
+def _words(tag, n):
+    return " ".join(f"{tag}{i}" for i in range(n))
+
+
+def test_integrated_report_without_item_headings():
+    """GE/JPM/MS style: sections titled but never labelled 'Item N'."""
+    text = "\n".join([
+        "Contents", "Business", "Risk Factors", "Management's Discussion and Analysis",  # TOC
+        "Business", _words("biz", 1200),
+        "Risk Factors", _words("risk", 1500),
+        "Management’s Discussion and Analysis of Financial Condition and Results of Operations",
+        _words("mda", 2000),
+        "Consolidated Financial Statements", _words("fin", 1500),
+    ])
+    s = split_items(text)
+    assert len(s["1"].split()) >= 1200 and "risk0" not in s["1"]
+    assert len(s["1A"].split()) >= 1500 and "mda0" not in s["1A"]
+    assert len(s["7"].split()) >= 2000 and "fin0" not in s["7"]
+    assert len(s["8"].split()) >= 1500
+
+
+def test_item_7_cross_reference_falls_back_to_title():
+    """Chevron style: 'Item 7' is a one-line pointer; the real MD&A appears later by title."""
+    text = "\n".join([
+        "Item 1. Business", _words("biz", 1200),
+        "Item 1A. Risk Factors", _words("risk", 1500),
+        "Item 7. Management's Discussion and Analysis",
+        "The information is on page 40 of this report. " + _words("ptr", 60),
+        "Item 8. Financial Statements and Supplementary Data", "See page 60. " + _words("ptr8", 60),
+        "Item 9. Changes in and Disagreements with Accountants", _words("nine", 100),
+        "Management's Discussion and Analysis of Financial Condition and Results of Operations",
+        _words("mda", 3000),
+        "Consolidated Financial Statements", _words("fin", 2500),
+    ])
+    s = split_items(text)
+    assert "mda0" in s["7"] and len(s["7"].split()) >= 3000 and "fin0" not in s["7"]
+    assert "fin0" in s["8"] and len(s["8"].split()) >= 2500
+    # Item-labelled sections that were fine are untouched
+    assert s["1A"].startswith("Item 1A. Risk Factors")

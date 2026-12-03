@@ -1,5 +1,9 @@
 # 50 large US companies across sectors, so cross-company questions are interesting
 # Tech
+ACN
+QCOM
+TXN
+AVGO
 AAPL
 MSFT
 NVDA
@@ -9,29 +13,24 @@ META
 ORCL
 CRM
 ADBE
-INTC
 AMD
 CSCO
-IBM
 DELL
 HPQ
 # Finance
-JPM
-BAC
 GS
 MS
-V
 MA
 AXP
 # Healthcare
+ABT
 JNJ
-PFE
 MRK
 UNH
 ABBV
 LLY
 # Consumer
-WMT
+TMO
 COST
 TGT
 HD
@@ -42,9 +41,10 @@ KO
 PEP
 PG
 # Industrials / Energy / Auto
+HON
+LMT
 BA
 CAT
-GE
 UPS
 XOM
 CVX
