@@ -1,0 +1,7373 @@
+{
+ "created": "2026-12-10T00:47:22",
+ "k": 4,
+ "ks": [
+  1,
+  3,
+  4
+ ],
+ "candidates": 30,
+ "n_questions": 90,
+ "modes": {
+  "vector": {
+   "summary": {
+    "all": {
+     "hit@1": 0.6555555555555556,
+     "hit@3": 0.8333333333333334,
+     "hit@4": 0.8777777777777778,
+     "mrr": 0.75,
+     "gold_recall": 0.8611111111111112,
+     "section_hit": 0.9555555555555556,
+     "company_cover": 0.9888888888888889,
+     "candidate_recall": 0.9833333333333333,
+     "detected_companies": 0.9777777777777777,
+     "ms": 134.67188444450989
+    },
+    "single": {
+     "hit@1": 0.6142857142857143,
+     "hit@3": 0.8142857142857143,
+     "hit@4": 0.8714285714285714,
+     "mrr": 0.7214285714285714,
+     "gold_recall": 0.8714285714285714,
+     "section_hit": 0.9571428571428572,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "ms": 135.3260814287101
+    },
+    "compare": {
+     "hit@1": 0.8,
+     "hit@3": 0.9,
+     "hit@4": 0.9,
+     "mrr": 0.85,
+     "gold_recall": 0.825,
+     "section_hit": 0.95,
+     "company_cover": 0.95,
+     "candidate_recall": 0.925,
+     "ms": 132.38219499980914
+    }
+   },
+   "questions": [
+    {
+     "id": "s001",
+     "type": "single",
+     "ms": 218.12079999654088,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "AAPL_2026_1A_0013",
+      "AAPL_2026_1A_0019",
+      "AAPL_2026_1A_0010",
+      "AAPL_2026_1A_0005"
+     ]
+    },
+    {
+     "id": "s002",
+     "type": "single",
+     "ms": 140.9910999936983,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ABBV_2025_1A_0003",
+      "ABBV_2025_1A_0004",
+      "ABBV_2025_1A_0024",
+      "ABBV_2025_1A_0028"
+     ]
+    },
+    {
+     "id": "s003",
+     "type": "single",
+     "ms": 159.93610001169145,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ABT_2025_1A_0009",
+      "ABT_2025_1A_0012",
+      "ABT_2025_1A_0003",
+      "ABT_2025_1A_0010"
+     ]
+    },
+    {
+     "id": "s004",
+     "type": "single",
+     "ms": 145.75219999824185,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ACN_2026_1A_0026",
+      "ACN_2026_1A_0025",
+      "ACN_2026_1A_0001",
+      "ACN_2026_1A_0000"
+     ]
+    },
+    {
+     "id": "s005",
+     "type": "single",
+     "ms": 150.4311000026064,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ADBE_2025_1A_0014",
+      "ADBE_2025_1A_0011",
+      "ADBE_2025_1A_0025",
+      "ADBE_2025_1A_0013"
+     ]
+    },
+    {
+     "id": "s006",
+     "type": "single",
+     "ms": 135.2945999969961,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "AAPL_2026_1A_0020",
+      "AAPL_2026_1A_0021",
+      "AAPL_2026_1A_0004",
+      "AAPL_2026_1A_0019"
+     ]
+    },
+    {
+     "id": "s007",
+     "type": "single",
+     "ms": 127.35880000400357,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ABBV_2025_1A_0016",
+      "ABBV_2025_1A_0015",
+      "ABBV_2025_1A_0005",
+      "ABBV_2025_1A_0013"
+     ]
+    },
+    {
+     "id": "s008",
+     "type": "single",
+     "ms": 133.43190000159666,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ABT_2025_1A_0015",
+      "ABT_2025_1A_0014",
+      "ABT_2025_1A_0005",
+      "ABT_2025_1A_0003"
+     ]
+    },
+    {
+     "id": "s009",
+     "type": "single",
+     "ms": 121.64250000205357,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ACN_2026_1A_0027",
+      "ACN_2026_1A_0009",
+      "ACN_2026_1A_0026",
+      "ACN_2026_1A_0003"
+     ]
+    },
+    {
+     "id": "s010",
+     "type": "single",
+     "ms": 129.99989998934325,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ADBE_2025_1A_0007",
+      "ADBE_2025_1A_0008",
+      "ADBE_2025_1A_0006",
+      "ADBE_2025_1A_0000"
+     ]
+    },
+    {
+     "id": "s011",
+     "type": "single",
+     "ms": 120.8111000014469,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "AMD_2025_1A_0014",
+      "AMD_2025_1A_0013",
+      "AMD_2025_1A_0011",
+      "AMD_2025_1A_0006"
+     ]
+    },
+    {
+     "id": "s012",
+     "type": "single",
+     "ms": 146.5232000045944,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.3333333333333333,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "AMZN_2025_1A_0011",
+      "AMZN_2025_1A_0010",
+      "AMZN_2025_1A_0001",
+      "AMZN_2025_1A_0006"
+     ]
+    },
+    {
+     "id": "s013",
+     "type": "single",
+     "ms": 127.50240000605118,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "AVGO_2025_1A_0036",
+      "AVGO_2025_1A_0038",
+      "AVGO_2025_1A_0039",
+      "AVGO_2025_1A_0003"
+     ]
+    },
+    {
+     "id": "s014",
+     "type": "single",
+     "ms": 104.99969999364112,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "AXP_2025_1A_0019",
+      "AXP_2025_1A_0020",
+      "AXP_2025_1A_0042",
+      "AXP_2025_1A_0049"
+     ]
+    },
+    {
+     "id": "s015",
+     "type": "single",
+     "ms": 104.48429999814834,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.3333333333333333,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "BA_2025_8_0126",
+      "BA_2025_1A_0006",
+      "BA_2025_1A_0004",
+      "BA_2025_7_0016"
+     ]
+    },
+    {
+     "id": "s016",
+     "type": "single",
+     "ms": 99.24709999177139,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "CAT_2025_1A_0031",
+      "CAT_2025_1A_0032",
+      "CAT_2025_1A_0008",
+      "CAT_2025_1A_0007"
+     ]
+    },
+    {
+     "id": "s017",
+     "type": "single",
+     "ms": 86.21010000933893,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "COST_2026_1A_0014",
+      "COST_2026_7A_0001",
+      "COST_2026_1A_0009",
+      "COST_2026_1A_0013"
+     ]
+    },
+    {
+     "id": "s018",
+     "type": "single",
+     "ms": 96.13000000535976,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "CRM_2026_1A_0011",
+      "CRM_2026_1A_0026",
+      "CRM_2026_1A_0012",
+      "CRM_2026_1A_0000"
+     ]
+    },
+    {
+     "id": "s019",
+     "type": "single",
+     "ms": 92.30889999889769,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "CSCO_2026_1A_0013",
+      "CSCO_2026_1A_0015",
+      "CSCO_2026_1A_0002",
+      "CSCO_2026_7_0020"
+     ]
+    },
+    {
+     "id": "s020",
+     "type": "single",
+     "ms": 104.87049999937881,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "CVX_2025_1A_0009",
+      "CVX_2025_1A_0037",
+      "CVX_2025_1A_0008",
+      "CVX_2025_1A_0038"
+     ]
+    },
+    {
+     "id": "s021",
+     "type": "single",
+     "ms": 96.57770000922028,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "DELL_2026_7A_0002",
+      "DELL_2026_1A_0017",
+      "DELL_2026_7_0043",
+      "DELL_2026_7_0009"
+     ]
+    },
+    {
+     "id": "s022",
+     "type": "single",
+     "ms": 109.26529999414925,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "DIS_2026_1A_0008",
+      "DIS_2026_1A_0009",
+      "DIS_2026_1A_0004",
+      "DIS_2026_1A_0000"
+     ]
+    },
+    {
+     "id": "s023",
+     "type": "single",
+     "ms": 143.61769999959506,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "F_2025_1A_0035",
+      "F_2025_7_0002",
+      "F_2025_1A_0034",
+      "F_2025_3_0005"
+     ]
+    },
+    {
+     "id": "s024",
+     "type": "single",
+     "ms": 133.35419999202713,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "GM_2025_1A_0027",
+      "GM_2025_1A_0028",
+      "GM_2025_1A_0009",
+      "GM_2025_1A_0011"
+     ]
+    },
+    {
+     "id": "s025",
+     "type": "single",
+     "ms": 125.91990000510123,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "GOOGL_2025_1A_0007",
+      "GOOGL_2025_1A_0006",
+      "GOOGL_2025_1A_0008",
+      "GOOGL_2025_1A_0011"
+     ]
+    },
+    {
+     "id": "s026",
+     "type": "single",
+     "ms": 159.52099999412894,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "GS_2025_1A_0040",
+      "GS_2025_1A_0030",
+      "GS_2025_1A_0052",
+      "GS_2025_1A_0074"
+     ]
+    },
+    {
+     "id": "s027",
+     "type": "single",
+     "ms": 113.4992000006605,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "HD_2026_1A_0032",
+      "HD_2026_1A_0015",
+      "HD_2026_1A_0031",
+      "HD_2026_1A_0024"
+     ]
+    },
+    {
+     "id": "s028",
+     "type": "single",
+     "ms": 142.32319999428,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "HON_2025_1A_0020",
+      "HON_2025_1A_0018",
+      "HON_2025_1A_0019",
+      "HON_2025_1A_0016"
+     ]
+    },
+    {
+     "id": "s029",
+     "type": "single",
+     "ms": 149.2963999917265,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "HPQ_2025_1A_0030",
+      "HPQ_2025_7_0002",
+      "HPQ_2025_1A_0032",
+      "HPQ_2025_1A_0034"
+     ]
+    },
+    {
+     "id": "s030",
+     "type": "single",
+     "ms": 151.16580000903923,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "JNJ_2025_1A_0017",
+      "JNJ_2025_1A_0015",
+      "JNJ_2025_7_0040",
+      "JNJ_2025_1A_0014"
+     ]
+    },
+    {
+     "id": "s031",
+     "type": "single",
+     "ms": 186.9031999958679,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 0.0,
+     "retrieved": [
+      "KO_2025_1A_0026",
+      "PG_2026_1A_0016",
+      "PG_2026_1A_0015",
+      "NVDA_2026_1A_0059"
+     ]
+    },
+    {
+     "id": "s032",
+     "type": "single",
+     "ms": 150.58020000287797,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "LLY_2025_1_0037",
+      "LLY_2025_1A_0033",
+      "LLY_2025_1A_0032",
+      "LLY_2025_1A_0028"
+     ]
+    },
+    {
+     "id": "s033",
+     "type": "single",
+     "ms": 145.27110000199173,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "LMT_2025_1A_0035",
+      "LMT_2025_8_0095",
+      "LMT_2025_3_0000",
+      "LMT_2025_1A_0034"
+     ]
+    },
+    {
+     "id": "s034",
+     "type": "single",
+     "ms": 148.2572000095388,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 1.0,
+     "mrr": 0.25,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "MA_2025_1A_0023",
+      "MA_2025_1A_0021",
+      "MA_2025_1A_0022",
+      "MA_2025_1A_0024"
+     ]
+    },
+    {
+     "id": "s035",
+     "type": "single",
+     "ms": 155.0241999939317,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "MCD_2025_1A_0018",
+      "MCD_2025_1A_0019",
+      "MCD_2025_1A_0007",
+      "MCD_2025_1A_0016"
+     ]
+    },
+    {
+     "id": "s036",
+     "type": "single",
+     "ms": 151.07669999997597,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "META_2025_1A_0081",
+      "META_2025_1A_0077",
+      "META_2025_1A_0071",
+      "META_2025_1A_0079"
+     ]
+    },
+    {
+     "id": "s037",
+     "type": "single",
+     "ms": 167.66929998993874,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "MRK_2025_1A_0033",
+      "MRK_2025_1A_0042",
+      "MRK_2025_1A_0008",
+      "MRK_2025_1A_0009"
+     ]
+    },
+    {
+     "id": "s038",
+     "type": "single",
+     "ms": 172.32420000073034,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "MS_2025_1A_0032",
+      "MS_2025_1A_0007",
+      "MS_2025_7_0137",
+      "MS_2025_1A_0008"
+     ]
+    },
+    {
+     "id": "s039",
+     "type": "single",
+     "ms": 152.86790000391193,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "MSFT_2026_1A_0033",
+      "MSFT_2026_1A_0041",
+      "MSFT_2026_1A_0030",
+      "MSFT_2026_1A_0013"
+     ]
+    },
+    {
+     "id": "s040",
+     "type": "single",
+     "ms": 141.35950000490993,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "NFLX_2025_1A_0034",
+      "NFLX_2025_1A_0004",
+      "NFLX_2025_1A_0026",
+      "NFLX_2025_1A_0033"
+     ]
+    },
+    {
+     "id": "s041",
+     "type": "single",
+     "ms": 137.44299999962095,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "NKE_2026_1A_0008",
+      "NKE_2026_1A_0009",
+      "NKE_2026_1A_0017",
+      "NKE_2026_1A_0012"
+     ]
+    },
+    {
+     "id": "s042",
+     "type": "single",
+     "ms": 141.6797999991104,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "NVDA_2026_1A_0048",
+      "NVDA_2026_1A_0041",
+      "NVDA_2026_1A_0047",
+      "NVDA_2026_1A_0001"
+     ]
+    },
+    {
+     "id": "s043",
+     "type": "single",
+     "ms": 157.2474999993574,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ORCL_2026_1A_0006",
+      "ORCL_2026_1A_0008",
+      "ORCL_2026_1A_0007",
+      "ORCL_2026_1A_0021"
+     ]
+    },
+    {
+     "id": "s044",
+     "type": "single",
+     "ms": 154.06329999677837,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "PEP_2025_1A_0020",
+      "PEP_2025_1_0017",
+      "PEP_2025_1A_0019",
+      "PEP_2025_1A_0018"
+     ]
+    },
+    {
+     "id": "s045",
+     "type": "single",
+     "ms": 131.2566999986302,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "PG_2026_1A_0005",
+      "PG_2026_1A_0004",
+      "PG_2026_1A_0002",
+      "PG_2026_7_0015"
+     ]
+    },
+    {
+     "id": "s046",
+     "type": "single",
+     "ms": 127.89160000102129,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "QCOM_2026_1A_0033",
+      "QCOM_2026_1A_0032",
+      "QCOM_2026_1A_0024",
+      "QCOM_2026_1A_0022"
+     ]
+    },
+    {
+     "id": "s047",
+     "type": "single",
+     "ms": 147.75389998976607,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "SBUX_2026_1A_0031",
+      "SBUX_2026_1A_0030",
+      "SBUX_2026_1A_0024",
+      "SBUX_2026_1A_0027"
+     ]
+    },
+    {
+     "id": "s048",
+     "type": "single",
+     "ms": 130.47329999972135,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "T_2025_1A_0019",
+      "T_2025_7_0026",
+      "T_2025_1A_0005",
+      "T_2025_1A_0000"
+     ]
+    },
+    {
+     "id": "s049",
+     "type": "single",
+     "ms": 143.66590000281576,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "TGT_2026_1A_0022",
+      "TGT_2026_1A_0023",
+      "TGT_2026_1A_0006",
+      "TGT_2026_1A_0007"
+     ]
+    },
+    {
+     "id": "s050",
+     "type": "single",
+     "ms": 135.97459999436978,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "TSLA_2025_1A_0004",
+      "TSLA_2025_1A_0001",
+      "TSLA_2025_1A_0002",
+      "TSLA_2025_1A_0003"
+     ]
+    },
+    {
+     "id": "s051",
+     "type": "single",
+     "ms": 153.9117000065744,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "TXN_2025_1A_0001",
+      "TXN_2025_1A_0006",
+      "TXN_2025_1A_0003",
+      "TXN_2025_1A_0000"
+     ]
+    },
+    {
+     "id": "s052",
+     "type": "single",
+     "ms": 121.32560000463855,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "UNH_2025_1A_0003",
+      "UNH_2025_1A_0002",
+      "UNH_2025_8_0018",
+      "UNH_2025_1A_0014"
+     ]
+    },
+    {
+     "id": "s053",
+     "type": "single",
+     "ms": 94.47260000160895,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "UPS_2025_1A_0013",
+      "UPS_2025_1A_0012",
+      "UPS_2025_7A_0000",
+      "UPS_2025_1A_0001"
+     ]
+    },
+    {
+     "id": "s054",
+     "type": "single",
+     "ms": 105.69419999956153,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.3333333333333333,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "VZ_2025_1A_0001",
+      "VZ_2025_1A_0002",
+      "VZ_2025_1A_0000",
+      "VZ_2025_1A_0003"
+     ]
+    },
+    {
+     "id": "s055",
+     "type": "single",
+     "ms": 135.74230000085663,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 1.0,
+     "mrr": 0.25,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "AAPL_2026_7A_0000",
+      "AAPL_2026_1A_0038",
+      "AAPL_2026_7A_0001",
+      "AAPL_2026_8_0017"
+     ]
+    },
+    {
+     "id": "s056",
+     "type": "single",
+     "ms": 129.4791999971494,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ABBV_2025_7_0002",
+      "ABBV_2025_7_0003",
+      "ABBV_2025_7_0005",
+      "ABBV_2025_1_0021"
+     ]
+    },
+    {
+     "id": "s057",
+     "type": "single",
+     "ms": 133.82220000494272,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ABT_2025_8_0075",
+      "ABT_2025_8_0069",
+      "ABT_2025_8_0074",
+      "ABT_2025_8_0072"
+     ]
+    },
+    {
+     "id": "s058",
+     "type": "single",
+     "ms": 117.8414000023622,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 0.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ACN_2026_7_0019",
+      "ACN_2026_7_0003",
+      "ACN_2026_7_0001",
+      "ACN_2026_7_0006"
+     ]
+    },
+    {
+     "id": "s059",
+     "type": "single",
+     "ms": 136.75450001028366,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 1.0,
+     "mrr": 0.25,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ADBE_2025_1A_0002",
+      "ADBE_2025_1A_0001",
+      "ADBE_2025_1_0007",
+      "ADBE_2025_1_0008"
+     ]
+    },
+    {
+     "id": "s060",
+     "type": "single",
+     "ms": 136.6400000115391,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "AMD_2025_1_0021",
+      "AMD_2025_1_0020",
+      "AMD_2025_1_0019",
+      "AMD_2025_1A_0005"
+     ]
+    },
+    {
+     "id": "s061",
+     "type": "single",
+     "ms": 111.87119998794515,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 1.0,
+     "mrr": 0.25,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "AMZN_2025_1A_0006",
+      "AMZN_2025_1A_0011",
+      "AMZN_2025_7A_0002",
+      "AMZN_2025_7_0004"
+     ]
+    },
+    {
+     "id": "s062",
+     "type": "single",
+     "ms": 141.95180000388063,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "AVGO_2025_8_0074",
+      "AVGO_2025_8_0075",
+      "AVGO_2025_8_0026",
+      "AVGO_2025_8_0027"
+     ]
+    },
+    {
+     "id": "s063",
+     "type": "single",
+     "ms": 141.9086999958381,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 0.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "BA_2025_1C_0001",
+      "BA_2025_1A_0019",
+      "BA_2025_1A_0006",
+      "BA_2025_1A_0007"
+     ]
+    },
+    {
+     "id": "s064",
+     "type": "single",
+     "ms": 141.8139000015799,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "CAT_2025_5_0001",
+      "CAT_2025_8_0088",
+      "CAT_2025_7_0028",
+      "CAT_2025_7_0029"
+     ]
+    },
+    {
+     "id": "s065",
+     "type": "single",
+     "ms": 143.59930000500754,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "COST_2026_8_0042",
+      "COST_2026_8_0043",
+      "COST_2026_8_0032",
+      "COST_2026_7_0010"
+     ]
+    },
+    {
+     "id": "s066",
+     "type": "single",
+     "ms": 140.29900000605267,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "CRM_2026_7_0009",
+      "CRM_2026_7_0008",
+      "CRM_2026_8_0016",
+      "CRM_2026_8_0023"
+     ]
+    },
+    {
+     "id": "s067",
+     "type": "single",
+     "ms": 138.826299997163,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "CSCO_2026_8_0088",
+      "CSCO_2026_7_0014",
+      "CSCO_2026_8_0086",
+      "CSCO_2026_7_0002"
+     ]
+    },
+    {
+     "id": "s068",
+     "type": "single",
+     "ms": 134.3980000092415,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 0.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "CVX_2025_1A_0147",
+      "CVX_2025_1A_0150",
+      "CVX_2025_1A_0142",
+      "CVX_2025_8_0016"
+     ]
+    },
+    {
+     "id": "s069",
+     "type": "single",
+     "ms": 138.05429999774788,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "DELL_2026_8_0020",
+      "DELL_2026_8_0053",
+      "DELL_2026_8_0032",
+      "DELL_2026_8_0021"
+     ]
+    },
+    {
+     "id": "s070",
+     "type": "single",
+     "ms": 125.04969998553861,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "DIS_2026_7_0003",
+      "DIS_2026_7_0002",
+      "DIS_2026_7_0034",
+      "DIS_2026_7_0006"
+     ]
+    },
+    {
+     "id": "c001",
+     "type": "compare",
+     "ms": 139.51429999724496,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "UPS_2025_1A_0015",
+      "T_2025_8_0075",
+      "UPS_2025_7_0056",
+      "T_2025_1A_0000"
+     ]
+    },
+    {
+     "id": "c002",
+     "type": "compare",
+     "ms": 132.08399999712128,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 0.5,
+     "section_hit": 1.0,
+     "company_cover": 0.0,
+     "candidate_recall": 0.5,
+     "detected_companies": 0.0,
+     "retrieved": [
+      "PEP_2025_7_0040",
+      "PEP_2025_7_0105",
+      "PEP_2025_7_0050",
+      "PEP_2025_7_0079"
+     ]
+    },
+    {
+     "id": "c003",
+     "type": "compare",
+     "ms": 135.35149999370333,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "TXN_2025_1A_0001",
+      "AMZN_2025_1A_0006",
+      "TXN_2025_1A_0006",
+      "AMZN_2025_1A_0003"
+     ]
+    },
+    {
+     "id": "c004",
+     "type": "compare",
+     "ms": 130.83900000492577,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 0.0,
+     "company_cover": 1.0,
+     "candidate_recall": 0.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "NFLX_2025_7A_0003",
+      "GOOGL_2025_1A_0014",
+      "NFLX_2025_1A_0036",
+      "GOOGL_2025_8_0039"
+     ]
+    },
+    {
+     "id": "c005",
+     "type": "compare",
+     "ms": 117.2011000016937,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "CAT_2025_1A_0011",
+      "HON_2025_1A_0033",
+      "CAT_2025_1A_0009",
+      "HON_2025_1A_0031"
+     ]
+    },
+    {
+     "id": "c006",
+     "type": "compare",
+     "ms": 130.6466999958502,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 0.5,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "NKE_2026_7_0031",
+      "ADBE_2025_7_0022",
+      "NKE_2026_7_0005",
+      "ADBE_2025_7_0020"
+     ]
+    },
+    {
+     "id": "c007",
+     "type": "compare",
+     "ms": 159.99190000002272,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "GS_2025_1A_0062",
+      "ACN_2026_1A_0001",
+      "GS_2025_7_0134",
+      "ACN_2026_1A_0000"
+     ]
+    },
+    {
+     "id": "c008",
+     "type": "compare",
+     "ms": 104.73620000993833,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ACN_2026_7_0003",
+      "ORCL_2026_7_0022",
+      "ACN_2026_7_0014",
+      "ORCL_2026_7_0025"
+     ]
+    },
+    {
+     "id": "c009",
+     "type": "compare",
+     "ms": 122.179000012693,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "VZ_2025_1A_0005",
+      "T_2025_1A_0016",
+      "VZ_2025_1A_0006",
+      "T_2025_1A_0015"
+     ]
+    },
+    {
+     "id": "c010",
+     "type": "compare",
+     "ms": 142.53899999312125,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "GM_2025_7_0021",
+      "TMO_2025_7_0008",
+      "GM_2025_7_0017",
+      "TMO_2025_1_0005"
+     ]
+    },
+    {
+     "id": "c011",
+     "type": "compare",
+     "ms": 135.1418999984162,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "UNH_2025_1A_0020",
+      "COST_2026_1A_0010",
+      "UNH_2025_1A_0005",
+      "COST_2026_1A_0002"
+     ]
+    },
+    {
+     "id": "c012",
+     "type": "compare",
+     "ms": 137.49300000199582,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "COST_2026_7_0003",
+      "PG_2026_7_0015",
+      "COST_2026_1A_0012",
+      "PG_2026_7_0014"
+     ]
+    },
+    {
+     "id": "c013",
+     "type": "compare",
+     "ms": 120.31379999825731,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "LMT_2025_1A_0027",
+      "AXP_2025_1A_0024",
+      "LMT_2025_8_0011",
+      "AXP_2025_1A_0025"
+     ]
+    },
+    {
+     "id": "c014",
+     "type": "compare",
+     "ms": 145.89129999512807,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "AAPL_2026_7_0005",
+      "CSCO_2026_7_0021",
+      "AAPL_2026_1A_0037",
+      "CSCO_2026_7_0022"
+     ]
+    },
+    {
+     "id": "c015",
+     "type": "compare",
+     "ms": 126.79770000977442,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "NVDA_2026_1A_0018",
+      "SBUX_2026_1A_0015",
+      "NVDA_2026_7_0006",
+      "SBUX_2026_1A_0016"
+     ]
+    },
+    {
+     "id": "c016",
+     "type": "compare",
+     "ms": 108.65280000143684,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ABBV_2025_7_0025",
+      "MRK_2025_7_0074",
+      "ABBV_2025_7_0026",
+      "MRK_2025_8_0016"
+     ]
+    },
+    {
+     "id": "c017",
+     "type": "compare",
+     "ms": 133.60580000153277,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "HPQ_2025_1A_0042",
+      "ORCL_2026_1A_0051",
+      "HPQ_2025_7_0024",
+      "ORCL_2026_1A_0050"
+     ]
+    },
+    {
+     "id": "c018",
+     "type": "compare",
+     "ms": 138.5485999926459,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ABT_2025_7_0039",
+      "PEP_2025_7_0082",
+      "ABT_2025_8_0013",
+      "PEP_2025_7_0081"
+     ]
+    },
+    {
+     "id": "c019",
+     "type": "compare",
+     "ms": 150.61419999983627,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "META_2025_1A_0092",
+      "GOOGL_2025_1A_0020",
+      "META_2025_1A_0088",
+      "GOOGL_2025_1A_0021"
+     ]
+    },
+    {
+     "id": "c020",
+     "type": "compare",
+     "ms": 135.50209999084473,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 0.5,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "GOOGL_2025_8_0082",
+      "ADBE_2025_7_0012",
+      "GOOGL_2025_1_0010",
+      "ADBE_2025_8_0078"
+     ]
+    }
+   ]
+  },
+  "keyword": {
+   "summary": {
+    "all": {
+     "hit@1": 0.3888888888888889,
+     "hit@3": 0.6888888888888889,
+     "hit@4": 0.7555555555555555,
+     "mrr": 0.5351851851851852,
+     "gold_recall": 0.7111111111111111,
+     "section_hit": 0.9222222222222223,
+     "company_cover": 0.9888888888888889,
+     "candidate_recall": 0.95,
+     "detected_companies": 0.9777777777777777,
+     "ms": 139.09348888911256
+    },
+    "single": {
+     "hit@1": 0.37142857142857144,
+     "hit@3": 0.6571428571428571,
+     "hit@4": 0.7285714285714285,
+     "mrr": 0.513095238095238,
+     "gold_recall": 0.7285714285714285,
+     "section_hit": 0.9,
+     "company_cover": 1.0,
+     "candidate_recall": 0.9428571428571428,
+     "ms": 142.50663714400227
+    },
+    "compare": {
+     "hit@1": 0.45,
+     "hit@3": 0.8,
+     "hit@4": 0.85,
+     "mrr": 0.6125,
+     "gold_recall": 0.65,
+     "section_hit": 1.0,
+     "company_cover": 0.95,
+     "candidate_recall": 0.975,
+     "ms": 127.14746999699855
+    }
+   },
+   "questions": [
+    {
+     "id": "s001",
+     "type": "single",
+     "ms": 173.5179999959655,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "AAPL_2026_1A_0013",
+      "AAPL_2026_1A_0008",
+      "AAPL_2026_1_0003",
+      "AAPL_2026_1A_0005"
+     ]
+    },
+    {
+     "id": "s002",
+     "type": "single",
+     "ms": 93.051200004993,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ABBV_2025_1A_0004",
+      "ABBV_2025_1A_0002",
+      "ABBV_2025_1A_0003",
+      "ABBV_2025_8_0102"
+     ]
+    },
+    {
+     "id": "s003",
+     "type": "single",
+     "ms": 128.03669999993872,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ABT_2025_1A_0009",
+      "ABT_2025_1A_0012",
+      "ABT_2025_1A_0006",
+      "ABT_2025_1A_0004"
+     ]
+    },
+    {
+     "id": "s004",
+     "type": "single",
+     "ms": 139.70960000006016,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ACN_2026_1A_0000",
+      "ACN_2026_1A_0025",
+      "ACN_2026_1A_0001",
+      "ACN_2026_7_0017"
+     ]
+    },
+    {
+     "id": "s005",
+     "type": "single",
+     "ms": 137.94449999113567,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ADBE_2025_1A_0014",
+      "ADBE_2025_1C_0000",
+      "ADBE_2025_1_0016",
+      "ADBE_2025_1C_0001"
+     ]
+    },
+    {
+     "id": "s006",
+     "type": "single",
+     "ms": 137.87679999950342,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.3333333333333333,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "AAPL_2026_1A_0001",
+      "AAPL_2026_1A_0004",
+      "AAPL_2026_1A_0020",
+      "AAPL_2026_7_0000"
+     ]
+    },
+    {
+     "id": "s007",
+     "type": "single",
+     "ms": 133.39810000616126,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ABBV_2025_1A_0016",
+      "ABBV_2025_1A_0013",
+      "ABBV_2025_1_0012",
+      "ABBV_2025_1A_0001"
+     ]
+    },
+    {
+     "id": "s008",
+     "type": "single",
+     "ms": 123.1199000030756,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ABT_2025_1A_0000",
+      "ABT_2025_1A_0012",
+      "ABT_2025_1_0008",
+      "ABT_2025_7_0018"
+     ]
+    },
+    {
+     "id": "s009",
+     "type": "single",
+     "ms": 141.8506000045454,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.3333333333333333,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ACN_2026_1A_0001",
+      "ACN_2026_1A_0009",
+      "ACN_2026_1A_0027",
+      "ACN_2026_7_0004"
+     ]
+    },
+    {
+     "id": "s010",
+     "type": "single",
+     "ms": 136.5698000008706,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.3333333333333333,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ADBE_2025_1A_0007",
+      "ADBE_2025_1C_0000",
+      "ADBE_2025_1A_0008",
+      "ADBE_2025_8_0048"
+     ]
+    },
+    {
+     "id": "s011",
+     "type": "single",
+     "ms": 159.2201000021305,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 0.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "AMD_2025_1C_0000",
+      "AMD_2025_1A_0013",
+      "AMD_2025_1A_0000",
+      "AMD_2025_7_0006"
+     ]
+    },
+    {
+     "id": "s012",
+     "type": "single",
+     "ms": 145.55059999111108,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.3333333333333333,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "AMZN_2025_7_0019",
+      "AMZN_2025_1A_0013",
+      "AMZN_2025_1A_0001",
+      "AMZN_2025_7_0015"
+     ]
+    },
+    {
+     "id": "s013",
+     "type": "single",
+     "ms": 144.74719999998342,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "AVGO_2025_8_0002",
+      "AVGO_2025_8_0001",
+      "AVGO_2025_1A_0000",
+      "AVGO_2025_1A_0003"
+     ]
+    },
+    {
+     "id": "s014",
+     "type": "single",
+     "ms": 139.8462999932235,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "AXP_2025_7_0061",
+      "AXP_2025_7_0062",
+      "AXP_2025_7_0056",
+      "AXP_2025_1A_0041"
+     ]
+    },
+    {
+     "id": "s015",
+     "type": "single",
+     "ms": 140.47040000150446,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "BA_2025_1A_0003",
+      "BA_2025_1A_0004",
+      "BA_2025_8_0054",
+      "BA_2025_8_0127"
+     ]
+    },
+    {
+     "id": "s016",
+     "type": "single",
+     "ms": 153.88340000936296,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "CAT_2025_1A_0031",
+      "CAT_2025_1A_0030",
+      "CAT_2025_7_0006",
+      "CAT_2025_7_0020"
+     ]
+    },
+    {
+     "id": "s017",
+     "type": "single",
+     "ms": 132.7236999932211,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 1.0,
+     "mrr": 0.25,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "COST_2026_7A_0001",
+      "COST_2026_8_0025",
+      "COST_2026_8_0026",
+      "COST_2026_1A_0014"
+     ]
+    },
+    {
+     "id": "s018",
+     "type": "single",
+     "ms": 132.23140001355205,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 1.0,
+     "mrr": 0.25,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "CRM_2026_7A_0006",
+      "CRM_2026_1A_0025",
+      "CRM_2026_8_0024",
+      "CRM_2026_1A_0026"
+     ]
+    },
+    {
+     "id": "s019",
+     "type": "single",
+     "ms": 138.33480000903364,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "CSCO_2026_7_0021",
+      "CSCO_2026_1A_0015",
+      "CSCO_2026_1A_0044",
+      "CSCO_2026_1A_0016"
+     ]
+    },
+    {
+     "id": "s020",
+     "type": "single",
+     "ms": 153.1754000025103,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.3333333333333333,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "CVX_2025_1A_0009",
+      "CVX_2025_1A_0007",
+      "CVX_2025_1A_0037",
+      "CVX_2025_1_0016"
+     ]
+    },
+    {
+     "id": "s021",
+     "type": "single",
+     "ms": 139.8810999962734,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 1.0,
+     "mrr": 0.25,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "DELL_2026_1A_0017",
+      "DELL_2026_7_0038",
+      "DELL_2026_7_0041",
+      "DELL_2026_1A_0031"
+     ]
+    },
+    {
+     "id": "s022",
+     "type": "single",
+     "ms": 134.39849999849685,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "DIS_2026_1A_0008",
+      "DIS_2026_1A_0009",
+      "DIS_2026_7_0032",
+      "DIS_2026_1A_0000"
+     ]
+    },
+    {
+     "id": "s023",
+     "type": "single",
+     "ms": 142.66219999990426,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "F_2025_1A_0035",
+      "F_2025_7_0063",
+      "F_2025_1A_0034",
+      "F_2025_7_0096"
+     ]
+    },
+    {
+     "id": "s024",
+     "type": "single",
+     "ms": 147.70040000439622,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "GM_2025_1A_0027",
+      "GM_2025_1A_0009",
+      "GM_2025_1A_0026",
+      "GM_2025_1_0017"
+     ]
+    },
+    {
+     "id": "s025",
+     "type": "single",
+     "ms": 143.55530000466388,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "GOOGL_2025_1A_0007",
+      "GOOGL_2025_1C_0000",
+      "GOOGL_2025_1A_0037",
+      "GOOGL_2025_7_0005"
+     ]
+    },
+    {
+     "id": "s026",
+     "type": "single",
+     "ms": 130.88179999613203,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 0.0,
+     "company_cover": 1.0,
+     "candidate_recall": 0.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "GS_2025_7_0175",
+      "GS_2025_7_0104",
+      "GS_2025_7_0173",
+      "GS_2025_7_0114"
+     ]
+    },
+    {
+     "id": "s027",
+     "type": "single",
+     "ms": 142.30089999909978,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "HD_2026_8_0008",
+      "HD_2026_1A_0032",
+      "HD_2026_1A_0035",
+      "HD_2026_7_0014"
+     ]
+    },
+    {
+     "id": "s028",
+     "type": "single",
+     "ms": 145.97219999996014,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "HON_2025_8_0139",
+      "HON_2025_1A_0020",
+      "HON_2025_1A_0016",
+      "HON_2025_8_0069"
+     ]
+    },
+    {
+     "id": "s029",
+     "type": "single",
+     "ms": 139.15380000253208,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "HPQ_2025_7_0002",
+      "HPQ_2025_1A_0030",
+      "HPQ_2025_1A_0005",
+      "HPQ_2025_1A_0045"
+     ]
+    },
+    {
+     "id": "s030",
+     "type": "single",
+     "ms": 131.67840000824071,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "JNJ_2025_1A_0017",
+      "JNJ_2025_7_0029",
+      "JNJ_2025_1A_0020",
+      "JNJ_2025_8_0048"
+     ]
+    },
+    {
+     "id": "s031",
+     "type": "single",
+     "ms": 427.74550001195166,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 0.0,
+     "company_cover": 1.0,
+     "candidate_recall": 0.0,
+     "detected_companies": 0.0,
+     "retrieved": [
+      "CRM_2026_1A_0045",
+      "KO_2025_7_0018",
+      "KO_2025_8_0026",
+      "META_2025_1A_0059"
+     ]
+    },
+    {
+     "id": "s032",
+     "type": "single",
+     "ms": 117.52139999589417,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 1.0,
+     "mrr": 0.25,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "LLY_2025_1A_0028",
+      "LLY_2025_1_0037",
+      "LLY_2025_1A_0032",
+      "LLY_2025_1A_0033"
+     ]
+    },
+    {
+     "id": "s033",
+     "type": "single",
+     "ms": 135.99390001036227,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "LMT_2025_1A_0035",
+      "LMT_2025_8_0096",
+      "LMT_2025_1_0015",
+      "LMT_2025_8_0039"
+     ]
+    },
+    {
+     "id": "s034",
+     "type": "single",
+     "ms": 125.15330000314862,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "MA_2025_1A_0021",
+      "MA_2025_1A_0024",
+      "MA_2025_8_0013",
+      "MA_2025_1A_0022"
+     ]
+    },
+    {
+     "id": "s035",
+     "type": "single",
+     "ms": 134.8180999921169,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "MCD_2025_1A_0018",
+      "MCD_2025_1A_0017",
+      "MCD_2025_8_0055",
+      "MCD_2025_8_0013"
+     ]
+    },
+    {
+     "id": "s036",
+     "type": "single",
+     "ms": 159.09810000448488,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "META_2025_1A_0072",
+      "META_2025_1A_0071",
+      "META_2025_1A_0013",
+      "META_2025_1A_0001"
+     ]
+    },
+    {
+     "id": "s037",
+     "type": "single",
+     "ms": 103.56590000446886,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "MRK_2025_1A_0008",
+      "MRK_2025_1A_0009",
+      "MRK_2025_1_0047",
+      "MRK_2025_1A_0032"
+     ]
+    },
+    {
+     "id": "s038",
+     "type": "single",
+     "ms": 116.80649999470916,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 0.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "MS_2025_7_0137",
+      "MS_2025_7_0090",
+      "MS_2025_7_0094",
+      "MS_2025_7_0091"
+     ]
+    },
+    {
+     "id": "s039",
+     "type": "single",
+     "ms": 148.31730000150856,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "MSFT_2026_1A_0033",
+      "MSFT_2026_1A_0030",
+      "MSFT_2026_1A_0028",
+      "MSFT_2026_1A_0019"
+     ]
+    },
+    {
+     "id": "s040",
+     "type": "single",
+     "ms": 136.495400001877,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.3333333333333333,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "NFLX_2025_1A_0014",
+      "NFLX_2025_7_0021",
+      "NFLX_2025_1A_0034",
+      "NFLX_2025_1A_0025"
+     ]
+    },
+    {
+     "id": "s041",
+     "type": "single",
+     "ms": 135.2411999978358,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "NKE_2026_1A_0008",
+      "NKE_2026_1A_0037",
+      "NKE_2026_1A_0001",
+      "NKE_2026_1_0002"
+     ]
+    },
+    {
+     "id": "s042",
+     "type": "single",
+     "ms": 141.64570000139065,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.3333333333333333,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "NVDA_2026_1A_0047",
+      "NVDA_2026_1A_0041",
+      "NVDA_2026_1A_0048",
+      "NVDA_2026_1A_0015"
+     ]
+    },
+    {
+     "id": "s043",
+     "type": "single",
+     "ms": 133.04700001026504,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ORCL_2026_1A_0006",
+      "ORCL_2026_1_0016",
+      "ORCL_2026_1A_0007",
+      "ORCL_2026_8_0001"
+     ]
+    },
+    {
+     "id": "s044",
+     "type": "single",
+     "ms": 134.41600000078324,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "PEP_2025_1A_0019",
+      "PEP_2025_1_0016",
+      "PEP_2025_1_0017",
+      "PEP_2025_7_0005"
+     ]
+    },
+    {
+     "id": "s045",
+     "type": "single",
+     "ms": 134.95759999204893,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "PG_2026_1A_0004",
+      "PG_2026_1A_0005",
+      "PG_2026_8_0016",
+      "PG_2026_7_0015"
+     ]
+    },
+    {
+     "id": "s046",
+     "type": "single",
+     "ms": 142.37580000190064,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "QCOM_2026_1A_0033",
+      "QCOM_2026_1A_0032",
+      "QCOM_2026_1A_0030",
+      "QCOM_2026_1A_0024"
+     ]
+    },
+    {
+     "id": "s047",
+     "type": "single",
+     "ms": 149.50249998946674,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "SBUX_2026_1A_0031",
+      "SBUX_2026_7_0025",
+      "SBUX_2026_1A_0029",
+      "SBUX_2026_1A_0011"
+     ]
+    },
+    {
+     "id": "s048",
+     "type": "single",
+     "ms": 135.61109999136534,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "T_2025_1A_0019",
+      "T_2025_8_0060",
+      "T_2025_7_0026",
+      "T_2025_1A_0005"
+     ]
+    },
+    {
+     "id": "s049",
+     "type": "single",
+     "ms": 130.3046999964863,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "TGT_2026_1C_0000",
+      "TGT_2026_1A_0022",
+      "TGT_2026_1C_0001",
+      "TGT_2026_1A_0020"
+     ]
+    },
+    {
+     "id": "s050",
+     "type": "single",
+     "ms": 142.49610000115354,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "TSLA_2025_1A_0004",
+      "TSLA_2025_1A_0005",
+      "TSLA_2025_1A_0001",
+      "TSLA_2025_1A_0000"
+     ]
+    },
+    {
+     "id": "s051",
+     "type": "single",
+     "ms": 133.24460000148974,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "TXN_2025_1A_0001",
+      "TXN_2025_1A_0009",
+      "TXN_2025_1A_0003",
+      "TXN_2025_1A_0014"
+     ]
+    },
+    {
+     "id": "s052",
+     "type": "single",
+     "ms": 133.89130000723526,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 1.0,
+     "mrr": 0.25,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "UNH_2025_8_0018",
+      "UNH_2025_1A_0002",
+      "UNH_2025_8_0044",
+      "UNH_2025_1A_0003"
+     ]
+    },
+    {
+     "id": "s053",
+     "type": "single",
+     "ms": 141.49080000061076,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "UPS_2025_1A_0013",
+      "UPS_2025_1A_0000",
+      "UPS_2025_7A_0000",
+      "UPS_2025_7_0053"
+     ]
+    },
+    {
+     "id": "s054",
+     "type": "single",
+     "ms": 147.75799999188166,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 0.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "VZ_2025_1_0009",
+      "VZ_2025_7_0034",
+      "VZ_2025_7_0028",
+      "VZ_2025_1_0010"
+     ]
+    },
+    {
+     "id": "s055",
+     "type": "single",
+     "ms": 133.06870000087656,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "AAPL_2026_7A_0000",
+      "AAPL_2026_7A_0001",
+      "AAPL_2026_1A_0038",
+      "AAPL_2026_8_0029"
+     ]
+    },
+    {
+     "id": "s056",
+     "type": "single",
+     "ms": 126.39330000092741,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 0.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ABBV_2025_8_0033",
+      "ABBV_2025_8_0034",
+      "ABBV_2025_1_0019",
+      "ABBV_2025_8_0011"
+     ]
+    },
+    {
+     "id": "s057",
+     "type": "single",
+     "ms": 142.37910001247656,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ABT_2025_8_0074",
+      "ABT_2025_8_0069",
+      "ABT_2025_8_0075",
+      "ABT_2025_8_0070"
+     ]
+    },
+    {
+     "id": "s058",
+     "type": "single",
+     "ms": 136.71180000528693,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 0.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ACN_2026_7_0017",
+      "ACN_2026_7_0016",
+      "ACN_2026_7_0003",
+      "ACN_2026_7_0019"
+     ]
+    },
+    {
+     "id": "s059",
+     "type": "single",
+     "ms": 129.47739999799524,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ADBE_2025_1_0008",
+      "ADBE_2025_1_0002",
+      "ADBE_2025_1A_0002",
+      "ADBE_2025_8_0012"
+     ]
+    },
+    {
+     "id": "s060",
+     "type": "single",
+     "ms": 148.11599999666214,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "AMD_2025_1_0007",
+      "AMD_2025_1_0018",
+      "AMD_2025_1_0020",
+      "AMD_2025_1A_0007"
+     ]
+    },
+    {
+     "id": "s061",
+     "type": "single",
+     "ms": 142.10490000550635,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "AMZN_2025_7_0004",
+      "AMZN_2025_8_0001",
+      "AMZN_2025_1A_0000",
+      "AMZN_2025_7A_0002"
+     ]
+    },
+    {
+     "id": "s062",
+     "type": "single",
+     "ms": 158.31929999694694,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "AVGO_2025_8_0074",
+      "AVGO_2025_7_0001",
+      "AVGO_2025_8_0030",
+      "AVGO_2025_7_0016"
+     ]
+    },
+    {
+     "id": "s063",
+     "type": "single",
+     "ms": 155.3186000091955,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 0.0,
+     "company_cover": 1.0,
+     "candidate_recall": 0.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "BA_2025_1C_0001",
+      "BA_2025_1C_0000",
+      "BA_2025_1A_0020",
+      "BA_2025_7_0007"
+     ]
+    },
+    {
+     "id": "s064",
+     "type": "single",
+     "ms": 130.90469999588095,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "CAT_2025_5_0001",
+      "CAT_2025_8_0088",
+      "CAT_2025_7_0028",
+      "CAT_2025_7_0043"
+     ]
+    },
+    {
+     "id": "s065",
+     "type": "single",
+     "ms": 144.48060000722762,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "COST_2026_8_0042",
+      "COST_2026_8_0041",
+      "COST_2026_8_0034",
+      "COST_2026_8_0040"
+     ]
+    },
+    {
+     "id": "s066",
+     "type": "single",
+     "ms": 136.83550000132527,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.3333333333333333,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "CRM_2026_8_0000",
+      "CRM_2026_8_0001",
+      "CRM_2026_7_0009",
+      "CRM_2026_8_0004"
+     ]
+    },
+    {
+     "id": "s067",
+     "type": "single",
+     "ms": 140.07439999841154,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "CSCO_2026_7_0013",
+      "CSCO_2026_8_0088",
+      "CSCO_2026_1A_0031",
+      "CSCO_2026_8_0086"
+     ]
+    },
+    {
+     "id": "s068",
+     "type": "single",
+     "ms": 158.83410000242293,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "CVX_2025_1A_0007",
+      "CVX_2025_1_0005",
+      "CVX_2025_1A_0150",
+      "CVX_2025_1A_0055"
+     ]
+    },
+    {
+     "id": "s069",
+     "type": "single",
+     "ms": 139.76190000539646,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "DELL_2026_8_0020",
+      "DELL_2026_8_0052",
+      "DELL_2026_8_0053",
+      "DELL_2026_8_0079"
+     ]
+    },
+    {
+     "id": "s070",
+     "type": "single",
+     "ms": 127.74340000760276,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "DIS_2026_7_0001",
+      "DIS_2026_7_0002",
+      "DIS_2026_7_0034",
+      "DIS_2026_7_0005"
+     ]
+    },
+    {
+     "id": "c001",
+     "type": "compare",
+     "ms": 148.83070001087617,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 0.5,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "UPS_2025_7_0030",
+      "T_2025_1A_0000",
+      "UPS_2025_8_0031",
+      "T_2025_8_0075"
+     ]
+    },
+    {
+     "id": "c002",
+     "type": "compare",
+     "ms": 158.38970000913832,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 0.5,
+     "section_hit": 1.0,
+     "company_cover": 0.0,
+     "candidate_recall": 0.5,
+     "detected_companies": 0.0,
+     "retrieved": [
+      "PEP_2025_7_0040",
+      "PEP_2025_7_0046",
+      "PEP_2025_7_0152",
+      "PEP_2025_7_0050"
+     ]
+    },
+    {
+     "id": "c003",
+     "type": "compare",
+     "ms": 141.51780000247527,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "TXN_2025_1A_0001",
+      "AMZN_2025_7_0019",
+      "TXN_2025_1A_0014",
+      "AMZN_2025_8_0001"
+     ]
+    },
+    {
+     "id": "c004",
+     "type": "compare",
+     "ms": 104.49709999375045,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.3333333333333333,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "NFLX_2025_1A_0036",
+      "GOOGL_2025_7_0000",
+      "NFLX_2025_7_0002",
+      "GOOGL_2025_7_0012"
+     ]
+    },
+    {
+     "id": "c005",
+     "type": "compare",
+     "ms": 119.83379999583121,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 0.5,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "CAT_2025_1_0012",
+      "HON_2025_1A_0033",
+      "CAT_2025_1C_0001",
+      "HON_2025_8_0139"
+     ]
+    },
+    {
+     "id": "c006",
+     "type": "compare",
+     "ms": 137.92560000729281,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "NKE_2026_7_0032",
+      "ADBE_2025_7_0022",
+      "NKE_2026_8_0011",
+      "ADBE_2025_8_0006"
+     ]
+    },
+    {
+     "id": "c007",
+     "type": "compare",
+     "ms": 236.24549999658484,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 1.0,
+     "mrr": 0.25,
+     "gold_recall": 0.5,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "GS_2025_7_0135",
+      "ACN_2026_1A_0000",
+      "GS_2025_7_0104",
+      "ACN_2026_1A_0001"
+     ]
+    },
+    {
+     "id": "c008",
+     "type": "compare",
+     "ms": 111.58859998977277,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ACN_2026_7_0017",
+      "ORCL_2026_7_0025",
+      "ACN_2026_7_0003",
+      "ORCL_2026_7_0023"
+     ]
+    },
+    {
+     "id": "c009",
+     "type": "compare",
+     "ms": 141.66609999665525,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.3333333333333333,
+     "gold_recall": 0.5,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "VZ_2025_8_0077",
+      "T_2025_1A_0005",
+      "VZ_2025_1A_0005",
+      "T_2025_1A_0015"
+     ]
+    },
+    {
+     "id": "c010",
+     "type": "compare",
+     "ms": 143.6756999901263,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "GM_2025_1A_0020",
+      "TMO_2025_1_0005",
+      "GM_2025_7_0000",
+      "TMO_2025_7_0011"
+     ]
+    },
+    {
+     "id": "c011",
+     "type": "compare",
+     "ms": 124.0127999917604,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "UNH_2025_1A_0020",
+      "COST_2026_1_0006",
+      "UNH_2025_1A_0017",
+      "COST_2026_1A_0010"
+     ]
+    },
+    {
+     "id": "c012",
+     "type": "compare",
+     "ms": 138.6655999958748,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "COST_2026_7_0003",
+      "PG_2026_7_0018",
+      "COST_2026_7_0008",
+      "PG_2026_7_0015"
+     ]
+    },
+    {
+     "id": "c013",
+     "type": "compare",
+     "ms": 126.2053999962518,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "LMT_2025_1A_0027",
+      "AXP_2025_1A_0024",
+      "LMT_2025_7_0001",
+      "AXP_2025_1A_0025"
+     ]
+    },
+    {
+     "id": "c014",
+     "type": "compare",
+     "ms": 115.49869998998474,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "AAPL_2026_7_0005",
+      "CSCO_2026_7_0021",
+      "AAPL_2026_1A_0037",
+      "CSCO_2026_7_0018"
+     ]
+    },
+    {
+     "id": "c015",
+     "type": "compare",
+     "ms": 109.7511999978451,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "NVDA_2026_7_0005",
+      "SBUX_2026_1A_0014",
+      "NVDA_2026_7_0006",
+      "SBUX_2026_1A_0013"
+     ]
+    },
+    {
+     "id": "c016",
+     "type": "compare",
+     "ms": 141.0228000022471,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.3333333333333333,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ABBV_2025_8_0104",
+      "MRK_2025_8_0152",
+      "ABBV_2025_7_0025",
+      "MRK_2025_7_0074"
+     ]
+    },
+    {
+     "id": "c017",
+     "type": "compare",
+     "ms": 107.44399999384768,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 0.5,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "HPQ_2025_1A_0042",
+      "ORCL_2026_8_0050",
+      "HPQ_2025_7_0024",
+      "ORCL_2026_8_0048"
+     ]
+    },
+    {
+     "id": "c018",
+     "type": "compare",
+     "ms": 90.15049999288749,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 0.5,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ABT_2025_7_0039",
+      "PEP_2025_7_0150",
+      "ABT_2025_8_0013",
+      "PEP_2025_7_0151"
+     ]
+    },
+    {
+     "id": "c019",
+     "type": "compare",
+     "ms": 72.86439999006689,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "META_2025_1A_0092",
+      "GOOGL_2025_1A_0020",
+      "META_2025_1C_0001",
+      "GOOGL_2025_1A_0012"
+     ]
+    },
+    {
+     "id": "c020",
+     "type": "compare",
+     "ms": 73.16339999670163,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 0.5,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "GOOGL_2025_8_0031",
+      "ADBE_2025_7_0012",
+      "GOOGL_2025_8_0014",
+      "ADBE_2025_7_0008"
+     ]
+    }
+   ]
+  },
+  "hybrid": {
+   "summary": {
+    "all": {
+     "hit@1": 0.6111111111111112,
+     "hit@3": 0.8111111111111111,
+     "hit@4": 0.8333333333333334,
+     "mrr": 0.7055555555555556,
+     "gold_recall": 0.8222222222222222,
+     "section_hit": 0.9666666666666667,
+     "company_cover": 0.9777777777777777,
+     "candidate_recall": 0.9833333333333333,
+     "detected_companies": 0.9777777777777777,
+     "ms": 71.4496700000988
+    },
+    "single": {
+     "hit@1": 0.5857142857142857,
+     "hit@3": 0.7857142857142857,
+     "hit@4": 0.8142857142857143,
+     "mrr": 0.680952380952381,
+     "gold_recall": 0.8142857142857143,
+     "section_hit": 0.9571428571428572,
+     "company_cover": 0.9857142857142858,
+     "candidate_recall": 0.9857142857142858,
+     "ms": 72.10555428547585
+    },
+    "compare": {
+     "hit@1": 0.7,
+     "hit@3": 0.9,
+     "hit@4": 0.9,
+     "mrr": 0.7916666666666666,
+     "gold_recall": 0.85,
+     "section_hit": 1.0,
+     "company_cover": 0.95,
+     "candidate_recall": 0.975,
+     "ms": 69.15407500127912
+    }
+   },
+   "questions": [
+    {
+     "id": "s001",
+     "type": "single",
+     "ms": 74.69170000695158,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "AAPL_2026_1A_0013",
+      "AAPL_2026_1A_0005",
+      "AAPL_2026_1A_0008",
+      "AAPL_2026_1A_0037"
+     ]
+    },
+    {
+     "id": "s002",
+     "type": "single",
+     "ms": 67.7564999932656,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ABBV_2025_1A_0004",
+      "ABBV_2025_1A_0003",
+      "ABBV_2025_1A_0002",
+      "ABBV_2025_1A_0001"
+     ]
+    },
+    {
+     "id": "s003",
+     "type": "single",
+     "ms": 64.68589999713004,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ABT_2025_1A_0009",
+      "ABT_2025_1A_0012",
+      "ABT_2025_1A_0003",
+      "ABT_2025_1A_0010"
+     ]
+    },
+    {
+     "id": "s004",
+     "type": "single",
+     "ms": 77.56769999105018,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ACN_2026_1A_0025",
+      "ACN_2026_1A_0000",
+      "ACN_2026_1A_0001",
+      "ACN_2026_1A_0026"
+     ]
+    },
+    {
+     "id": "s005",
+     "type": "single",
+     "ms": 65.37379999645054,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ADBE_2025_1A_0014",
+      "ADBE_2025_1C_0000",
+      "ADBE_2025_1A_0025",
+      "ADBE_2025_1A_0015"
+     ]
+    },
+    {
+     "id": "s006",
+     "type": "single",
+     "ms": 77.52459999755956,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "AAPL_2026_1A_0020",
+      "AAPL_2026_1A_0004",
+      "AAPL_2026_1A_0001",
+      "AAPL_2026_1A_0019"
+     ]
+    },
+    {
+     "id": "s007",
+     "type": "single",
+     "ms": 63.072000004467554,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ABBV_2025_1A_0016",
+      "ABBV_2025_1A_0013",
+      "ABBV_2025_1A_0005",
+      "ABBV_2025_1A_0001"
+     ]
+    },
+    {
+     "id": "s008",
+     "type": "single",
+     "ms": 85.57890000520274,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ABT_2025_1A_0015",
+      "ABT_2025_1A_0012",
+      "ABT_2025_1A_0000",
+      "ABT_2025_1A_0014"
+     ]
+    },
+    {
+     "id": "s009",
+     "type": "single",
+     "ms": 89.46390000346582,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ACN_2026_1A_0027",
+      "ACN_2026_1A_0009",
+      "ACN_2026_1A_0001",
+      "ACN_2026_1A_0026"
+     ]
+    },
+    {
+     "id": "s010",
+     "type": "single",
+     "ms": 129.86570000066422,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ADBE_2025_1A_0007",
+      "ADBE_2025_1A_0008",
+      "ADBE_2025_1A_0000",
+      "ADBE_2025_1A_0006"
+     ]
+    },
+    {
+     "id": "s011",
+     "type": "single",
+     "ms": 87.88569999160245,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "AMD_2025_1A_0013",
+      "AMD_2025_1A_0000",
+      "AMD_2025_1A_0022",
+      "AMD_2025_1A_0037"
+     ]
+    },
+    {
+     "id": "s012",
+     "type": "single",
+     "ms": 110.84179999306798,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "AMZN_2025_1A_0001",
+      "AMZN_2025_1A_0011",
+      "AMZN_2025_1A_0013",
+      "AMZN_2025_1A_0006"
+     ]
+    },
+    {
+     "id": "s013",
+     "type": "single",
+     "ms": 80.70320000115316,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "AVGO_2025_1A_0003",
+      "AVGO_2025_1A_0038",
+      "AVGO_2025_1A_0000",
+      "AVGO_2025_1A_0039"
+     ]
+    },
+    {
+     "id": "s014",
+     "type": "single",
+     "ms": 77.86699999996927,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "AXP_2025_1A_0041",
+      "AXP_2025_1A_0042",
+      "AXP_2025_1A_0020",
+      "AXP_2025_7_0062"
+     ]
+    },
+    {
+     "id": "s015",
+     "type": "single",
+     "ms": 74.32410000183154,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "BA_2025_1A_0004",
+      "BA_2025_1A_0003",
+      "BA_2025_8_0127",
+      "BA_2025_7_0016"
+     ]
+    },
+    {
+     "id": "s016",
+     "type": "single",
+     "ms": 69.27659999928437,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "CAT_2025_1A_0031",
+      "CAT_2025_1A_0030",
+      "CAT_2025_1A_0007",
+      "CAT_2025_7_0020"
+     ]
+    },
+    {
+     "id": "s017",
+     "type": "single",
+     "ms": 63.87410000024829,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "COST_2026_7A_0001",
+      "COST_2026_1A_0014",
+      "COST_2026_1A_0013",
+      "COST_2026_8_0026"
+     ]
+    },
+    {
+     "id": "s018",
+     "type": "single",
+     "ms": 70.77579999167938,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "CRM_2026_1A_0026",
+      "CRM_2026_1A_0011",
+      "CRM_2026_1A_0025",
+      "CRM_2026_7A_0006"
+     ]
+    },
+    {
+     "id": "s019",
+     "type": "single",
+     "ms": 83.3000999991782,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "CSCO_2026_1A_0015",
+      "CSCO_2026_1A_0013",
+      "CSCO_2026_1A_0044",
+      "CSCO_2026_1_0016"
+     ]
+    },
+    {
+     "id": "s020",
+     "type": "single",
+     "ms": 95.89509999204893,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "CVX_2025_1A_0009",
+      "CVX_2025_1A_0037",
+      "CVX_2025_1A_0007",
+      "CVX_2025_1A_0010"
+     ]
+    },
+    {
+     "id": "s021",
+     "type": "single",
+     "ms": 86.1639000067953,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.3333333333333333,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "DELL_2026_1A_0017",
+      "DELL_2026_7_0038",
+      "DELL_2026_1A_0031",
+      "DELL_2026_7_0043"
+     ]
+    },
+    {
+     "id": "s022",
+     "type": "single",
+     "ms": 69.50250000227243,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "DIS_2026_1A_0008",
+      "DIS_2026_1A_0009",
+      "DIS_2026_1A_0000",
+      "DIS_2026_1A_0004"
+     ]
+    },
+    {
+     "id": "s023",
+     "type": "single",
+     "ms": 80.21319999534171,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "F_2025_1A_0035",
+      "F_2025_1A_0034",
+      "F_2025_1A_0030",
+      "F_2025_1_0005"
+     ]
+    },
+    {
+     "id": "s024",
+     "type": "single",
+     "ms": 89.80080000765156,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.3333333333333333,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "GM_2025_1A_0027",
+      "GM_2025_1A_0009",
+      "GM_2025_1A_0028",
+      "GM_2025_1A_0005"
+     ]
+    },
+    {
+     "id": "s025",
+     "type": "single",
+     "ms": 81.22940000612289,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "GOOGL_2025_1A_0007",
+      "GOOGL_2025_1A_0008",
+      "GOOGL_2025_1A_0015",
+      "GOOGL_2025_1A_0037"
+     ]
+    },
+    {
+     "id": "s026",
+     "type": "single",
+     "ms": 92.75569999590516,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "GS_2025_1A_0030",
+      "GS_2025_7_0173",
+      "GS_2025_7_0174",
+      "GS_2025_1A_0074"
+     ]
+    },
+    {
+     "id": "s027",
+     "type": "single",
+     "ms": 76.58290000108536,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "HD_2026_1A_0032",
+      "HD_2026_1A_0031",
+      "HD_2026_1A_0015",
+      "HD_2026_7_0014"
+     ]
+    },
+    {
+     "id": "s028",
+     "type": "single",
+     "ms": 77.08429999183863,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "HON_2025_1A_0020",
+      "HON_2025_1A_0016",
+      "HON_2025_1A_0018",
+      "HON_2025_1A_0021"
+     ]
+    },
+    {
+     "id": "s029",
+     "type": "single",
+     "ms": 64.43870000657625,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "HPQ_2025_1A_0030",
+      "HPQ_2025_7_0002",
+      "HPQ_2025_1A_0005",
+      "HPQ_2025_1A_0045"
+     ]
+    },
+    {
+     "id": "s030",
+     "type": "single",
+     "ms": 62.5136000016937,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "JNJ_2025_1A_0017",
+      "JNJ_2025_7_0040",
+      "JNJ_2025_1A_0015",
+      "JNJ_2025_7_0029"
+     ]
+    },
+    {
+     "id": "s031",
+     "type": "single",
+     "ms": 279.5153999904869,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 0.0,
+     "company_cover": 0.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 0.0,
+     "retrieved": [
+      "NVDA_2026_1A_0058",
+      "ACN_2026_1A_0022",
+      "META_2025_1A_0059",
+      "PG_2026_1A_0015"
+     ]
+    },
+    {
+     "id": "s032",
+     "type": "single",
+     "ms": 54.13340000086464,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.3333333333333333,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "LLY_2025_1_0037",
+      "LLY_2025_1A_0028",
+      "LLY_2025_1A_0033",
+      "LLY_2025_1A_0032"
+     ]
+    },
+    {
+     "id": "s033",
+     "type": "single",
+     "ms": 56.35670000629034,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "LMT_2025_1A_0035",
+      "LMT_2025_8_0095",
+      "LMT_2025_8_0096",
+      "LMT_2025_1_0015"
+     ]
+    },
+    {
+     "id": "s034",
+     "type": "single",
+     "ms": 64.80819999706,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "MA_2025_1A_0021",
+      "MA_2025_1A_0024",
+      "MA_2025_1A_0022",
+      "MA_2025_1A_0023"
+     ]
+    },
+    {
+     "id": "s035",
+     "type": "single",
+     "ms": 55.366000000503846,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "MCD_2025_1A_0018",
+      "MCD_2025_1A_0017",
+      "MCD_2025_1A_0016",
+      "MCD_2025_1A_0010"
+     ]
+    },
+    {
+     "id": "s036",
+     "type": "single",
+     "ms": 74.59039999230299,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "META_2025_1A_0071",
+      "META_2025_1A_0081",
+      "META_2025_1A_0072",
+      "META_2025_1A_0080"
+     ]
+    },
+    {
+     "id": "s037",
+     "type": "single",
+     "ms": 68.52100000833161,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "MRK_2025_1A_0008",
+      "MRK_2025_1A_0009",
+      "MRK_2025_1A_0032",
+      "MRK_2025_1A_0005"
+     ]
+    },
+    {
+     "id": "s038",
+     "type": "single",
+     "ms": 66.2064000061946,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 1.0,
+     "mrr": 0.25,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "MS_2025_7_0137",
+      "MS_2025_1A_0007",
+      "MS_2025_7_0138",
+      "MS_2025_1A_0032"
+     ]
+    },
+    {
+     "id": "s039",
+     "type": "single",
+     "ms": 65.26400000439025,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "MSFT_2026_1A_0033",
+      "MSFT_2026_1A_0030",
+      "MSFT_2026_1C_0003",
+      "MSFT_2026_1A_0034"
+     ]
+    },
+    {
+     "id": "s040",
+     "type": "single",
+     "ms": 59.93949998810422,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "NFLX_2025_1A_0034",
+      "NFLX_2025_1A_0004",
+      "NFLX_2025_1A_0025",
+      "NFLX_2025_1A_0026"
+     ]
+    },
+    {
+     "id": "s041",
+     "type": "single",
+     "ms": 59.687899993150495,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "NKE_2026_1A_0008",
+      "NKE_2026_1A_0017",
+      "NKE_2026_1A_0010",
+      "NKE_2026_1A_0037"
+     ]
+    },
+    {
+     "id": "s042",
+     "type": "single",
+     "ms": 60.03759999293834,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "NVDA_2026_1A_0048",
+      "NVDA_2026_1A_0047",
+      "NVDA_2026_1A_0041",
+      "NVDA_2026_1A_0039"
+     ]
+    },
+    {
+     "id": "s043",
+     "type": "single",
+     "ms": 63.557800007401966,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ORCL_2026_1A_0006",
+      "ORCL_2026_1A_0007",
+      "ORCL_2026_1A_0008",
+      "ORCL_2026_7_0000"
+     ]
+    },
+    {
+     "id": "s044",
+     "type": "single",
+     "ms": 59.80690001160838,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "PEP_2025_1A_0019",
+      "PEP_2025_1_0017",
+      "PEP_2025_1A_0018",
+      "PEP_2025_1_0016"
+     ]
+    },
+    {
+     "id": "s045",
+     "type": "single",
+     "ms": 58.627899998100474,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "PG_2026_1A_0005",
+      "PG_2026_1A_0004",
+      "PG_2026_7_0015",
+      "PG_2026_1A_0003"
+     ]
+    },
+    {
+     "id": "s046",
+     "type": "single",
+     "ms": 54.064299998572096,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "QCOM_2026_1A_0033",
+      "QCOM_2026_1A_0032",
+      "QCOM_2026_1A_0024",
+      "QCOM_2026_1A_0022"
+     ]
+    },
+    {
+     "id": "s047",
+     "type": "single",
+     "ms": 59.63189998874441,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "SBUX_2026_1A_0031",
+      "SBUX_2026_1A_0030",
+      "SBUX_2026_1A_0029",
+      "SBUX_2026_1A_0024"
+     ]
+    },
+    {
+     "id": "s048",
+     "type": "single",
+     "ms": 62.588200002210215,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "T_2025_1A_0019",
+      "T_2025_7_0026",
+      "T_2025_1A_0005",
+      "T_2025_8_0060"
+     ]
+    },
+    {
+     "id": "s049",
+     "type": "single",
+     "ms": 59.570900004473515,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "TGT_2026_1A_0022",
+      "TGT_2026_1C_0001",
+      "TGT_2026_1A_0023",
+      "TGT_2026_1A_0007"
+     ]
+    },
+    {
+     "id": "s050",
+     "type": "single",
+     "ms": 58.23560000862926,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "TSLA_2025_1A_0004",
+      "TSLA_2025_1A_0001",
+      "TSLA_2025_1A_0005",
+      "TSLA_2025_1A_0000"
+     ]
+    },
+    {
+     "id": "s051",
+     "type": "single",
+     "ms": 60.05580000055488,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "TXN_2025_1A_0001",
+      "TXN_2025_1A_0003",
+      "TXN_2025_1A_0000",
+      "TXN_2025_1A_0009"
+     ]
+    },
+    {
+     "id": "s052",
+     "type": "single",
+     "ms": 60.33790000947192,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.3333333333333333,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "UNH_2025_8_0018",
+      "UNH_2025_1A_0002",
+      "UNH_2025_1A_0003",
+      "UNH_2025_8_0044"
+     ]
+    },
+    {
+     "id": "s053",
+     "type": "single",
+     "ms": 61.95970000408124,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "UPS_2025_1A_0013",
+      "UPS_2025_7A_0000",
+      "UPS_2025_1A_0000",
+      "UPS_2025_1A_0012"
+     ]
+    },
+    {
+     "id": "s054",
+     "type": "single",
+     "ms": 61.16870000550989,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "VZ_2025_1_0009",
+      "VZ_2025_1A_0000",
+      "VZ_2025_7_0057",
+      "VZ_2025_1A_0001"
+     ]
+    },
+    {
+     "id": "s055",
+     "type": "single",
+     "ms": 61.33369999588467,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 1.0,
+     "mrr": 0.25,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "AAPL_2026_7A_0000",
+      "AAPL_2026_1A_0038",
+      "AAPL_2026_7A_0001",
+      "AAPL_2026_8_0017"
+     ]
+    },
+    {
+     "id": "s056",
+     "type": "single",
+     "ms": 54.94840000756085,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ABBV_2025_7_0005",
+      "ABBV_2025_8_0033",
+      "ABBV_2025_7_0014",
+      "ABBV_2025_1_0021"
+     ]
+    },
+    {
+     "id": "s057",
+     "type": "single",
+     "ms": 57.60960000043269,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.3333333333333333,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ABT_2025_8_0075",
+      "ABT_2025_8_0074",
+      "ABT_2025_8_0069",
+      "ABT_2025_8_0070"
+     ]
+    },
+    {
+     "id": "s058",
+     "type": "single",
+     "ms": 55.90639999718405,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 0.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ACN_2026_7_0019",
+      "ACN_2026_7_0003",
+      "ACN_2026_7_0016",
+      "ACN_2026_7_0006"
+     ]
+    },
+    {
+     "id": "s059",
+     "type": "single",
+     "ms": 56.08070000016596,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ADBE_2025_1A_0002",
+      "ADBE_2025_1_0008",
+      "ADBE_2025_1A_0001",
+      "ADBE_2025_1_0002"
+     ]
+    },
+    {
+     "id": "s060",
+     "type": "single",
+     "ms": 60.19899999955669,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "AMD_2025_1_0020",
+      "AMD_2025_1_0007",
+      "AMD_2025_1_0021",
+      "AMD_2025_1A_0004"
+     ]
+    },
+    {
+     "id": "s061",
+     "type": "single",
+     "ms": 60.684199997922406,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "AMZN_2025_7_0004",
+      "AMZN_2025_1A_0006",
+      "AMZN_2025_7A_0002",
+      "AMZN_2025_1A_0000"
+     ]
+    },
+    {
+     "id": "s062",
+     "type": "single",
+     "ms": 60.57999999029562,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "AVGO_2025_8_0074",
+      "AVGO_2025_8_0030",
+      "AVGO_2025_8_0035",
+      "AVGO_2025_8_0034"
+     ]
+    },
+    {
+     "id": "s063",
+     "type": "single",
+     "ms": 64.49459999566898,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 0.0,
+     "company_cover": 1.0,
+     "candidate_recall": 0.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "BA_2025_1C_0001",
+      "BA_2025_1A_0020",
+      "BA_2025_1A_0013",
+      "BA_2025_1A_0007"
+     ]
+    },
+    {
+     "id": "s064",
+     "type": "single",
+     "ms": 63.08859999990091,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "CAT_2025_5_0001",
+      "CAT_2025_8_0088",
+      "CAT_2025_7_0028",
+      "CAT_2025_7_0029"
+     ]
+    },
+    {
+     "id": "s065",
+     "type": "single",
+     "ms": 65.32029999652877,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "COST_2026_8_0042",
+      "COST_2026_8_0041",
+      "COST_2026_8_0043",
+      "COST_2026_8_0034"
+     ]
+    },
+    {
+     "id": "s066",
+     "type": "single",
+     "ms": 62.322400000994094,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "CRM_2026_7_0009",
+      "CRM_2026_8_0036",
+      "CRM_2026_7_0008",
+      "CRM_2026_8_0016"
+     ]
+    },
+    {
+     "id": "s067",
+     "type": "single",
+     "ms": 62.10789999749977,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "CSCO_2026_8_0088",
+      "CSCO_2026_8_0086",
+      "CSCO_2026_8_0087",
+      "CSCO_2026_7_0013"
+     ]
+    },
+    {
+     "id": "s068",
+     "type": "single",
+     "ms": 63.61009999818634,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "CVX_2025_1A_0150",
+      "CVX_2025_1_0005",
+      "CVX_2025_1A_0142",
+      "CVX_2025_8_0016"
+     ]
+    },
+    {
+     "id": "s069",
+     "type": "single",
+     "ms": 64.05509999603964,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "DELL_2026_8_0020",
+      "DELL_2026_8_0053",
+      "DELL_2026_8_0051",
+      "DELL_2026_8_0052"
+     ]
+    },
+    {
+     "id": "s070",
+     "type": "single",
+     "ms": 60.40650000795722,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "DIS_2026_7_0002",
+      "DIS_2026_7_0034",
+      "DIS_2026_7_0001",
+      "DIS_2026_7_0003"
+     ]
+    },
+    {
+     "id": "c001",
+     "type": "compare",
+     "ms": 74.63380000262987,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "UPS_2025_1A_0015",
+      "T_2025_8_0075",
+      "UPS_2025_7_0056",
+      "T_2025_1A_0000"
+     ]
+    },
+    {
+     "id": "c002",
+     "type": "compare",
+     "ms": 68.97239999671001,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 0.5,
+     "section_hit": 1.0,
+     "company_cover": 0.0,
+     "candidate_recall": 0.5,
+     "detected_companies": 0.0,
+     "retrieved": [
+      "PEP_2025_7_0040",
+      "PEP_2025_7_0050",
+      "PEP_2025_7_0105",
+      "PEP_2025_7_0047"
+     ]
+    },
+    {
+     "id": "c003",
+     "type": "compare",
+     "ms": 61.95580000348855,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "TXN_2025_1A_0001",
+      "AMZN_2025_1A_0003",
+      "TXN_2025_1A_0014",
+      "AMZN_2025_1A_0009"
+     ]
+    },
+    {
+     "id": "c004",
+     "type": "compare",
+     "ms": 63.580899994121864,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "NFLX_2025_1A_0036",
+      "GOOGL_2025_8_0039",
+      "NFLX_2025_7_0020",
+      "GOOGL_2025_7_0000"
+     ]
+    },
+    {
+     "id": "c005",
+     "type": "compare",
+     "ms": 72.4361000029603,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "CAT_2025_1A_0011",
+      "HON_2025_1A_0033",
+      "CAT_2025_1C_0001",
+      "HON_2025_1A_0031"
+     ]
+    },
+    {
+     "id": "c006",
+     "type": "compare",
+     "ms": 67.79610000376124,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "NKE_2026_7_0031",
+      "ADBE_2025_7_0022",
+      "NKE_2026_7_0032",
+      "ADBE_2025_7_0020"
+     ]
+    },
+    {
+     "id": "c007",
+     "type": "compare",
+     "ms": 77.92670000344515,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "GS_2025_7_0134",
+      "ACN_2026_1A_0001",
+      "GS_2025_1A_0062",
+      "ACN_2026_1A_0000"
+     ]
+    },
+    {
+     "id": "c008",
+     "type": "compare",
+     "ms": 70.39900000381749,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ACN_2026_7_0003",
+      "ORCL_2026_7_0025",
+      "ACN_2026_7_0017",
+      "ORCL_2026_7_0022"
+     ]
+    },
+    {
+     "id": "c009",
+     "type": "compare",
+     "ms": 63.10780000058003,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "VZ_2025_1A_0005",
+      "T_2025_1A_0015",
+      "VZ_2025_1A_0004",
+      "T_2025_1A_0016"
+     ]
+    },
+    {
+     "id": "c010",
+     "type": "compare",
+     "ms": 68.31139999849256,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "GM_2025_7_0021",
+      "TMO_2025_1_0005",
+      "GM_2025_7_0000",
+      "TMO_2025_7_0008"
+     ]
+    },
+    {
+     "id": "c011",
+     "type": "compare",
+     "ms": 68.37480000103824,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "UNH_2025_1A_0020",
+      "COST_2026_1A_0010",
+      "UNH_2025_1A_0011",
+      "COST_2026_1_0006"
+     ]
+    },
+    {
+     "id": "c012",
+     "type": "compare",
+     "ms": 62.06640000164043,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "COST_2026_7_0003",
+      "PG_2026_7_0015",
+      "COST_2026_1A_0012",
+      "PG_2026_7_0016"
+     ]
+    },
+    {
+     "id": "c013",
+     "type": "compare",
+     "ms": 74.5001999894157,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "LMT_2025_1A_0027",
+      "AXP_2025_1A_0024",
+      "LMT_2025_7_0001",
+      "AXP_2025_1A_0025"
+     ]
+    },
+    {
+     "id": "c014",
+     "type": "compare",
+     "ms": 68.77710000844672,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "AAPL_2026_7_0005",
+      "CSCO_2026_7_0021",
+      "AAPL_2026_1A_0037",
+      "CSCO_2026_7_0018"
+     ]
+    },
+    {
+     "id": "c015",
+     "type": "compare",
+     "ms": 62.00910000188742,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.3333333333333333,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "NVDA_2026_7_0006",
+      "SBUX_2026_1A_0014",
+      "NVDA_2026_1A_0018",
+      "SBUX_2026_1A_0016"
+     ]
+    },
+    {
+     "id": "c016",
+     "type": "compare",
+     "ms": 69.2290999868419,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ABBV_2025_7_0025",
+      "MRK_2025_7_0074",
+      "ABBV_2025_8_0104",
+      "MRK_2025_8_0152"
+     ]
+    },
+    {
+     "id": "c017",
+     "type": "compare",
+     "ms": 75.22110000718385,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "HPQ_2025_1A_0042",
+      "ORCL_2026_1A_0051",
+      "HPQ_2025_7_0024",
+      "ORCL_2026_1A_0050"
+     ]
+    },
+    {
+     "id": "c018",
+     "type": "compare",
+     "ms": 77.87540000572335,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ABT_2025_7_0039",
+      "PEP_2025_7_0151",
+      "ABT_2025_8_0013",
+      "PEP_2025_7_0082"
+     ]
+    },
+    {
+     "id": "c019",
+     "type": "compare",
+     "ms": 70.53130000713281,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "META_2025_1A_0092",
+      "GOOGL_2025_1A_0020",
+      "META_2025_1A_0088",
+      "GOOGL_2025_1A_0012"
+     ]
+    },
+    {
+     "id": "c020",
+     "type": "compare",
+     "ms": 65.377000006265,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 0.5,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "GOOGL_2025_8_0031",
+      "ADBE_2025_7_0012",
+      "GOOGL_2025_8_0014",
+      "ADBE_2025_7_0008"
+     ]
+    }
+   ]
+  },
+  "hybrid_rerank": {
+   "summary": {
+    "all": {
+     "hit@1": 0.6111111111111112,
+     "hit@3": 0.8888888888888888,
+     "hit@4": 0.9222222222222223,
+     "mrr": 0.7490740740740741,
+     "gold_recall": 0.9,
+     "section_hit": 0.9777777777777777,
+     "company_cover": 0.9777777777777777,
+     "candidate_recall": 0.9833333333333333,
+     "detected_companies": 0.9777777777777777,
+     "ms": 2252.575920000446
+    },
+    "single": {
+     "hit@1": 0.5857142857142857,
+     "hit@3": 0.8714285714285714,
+     "hit@4": 0.9142857142857143,
+     "mrr": 0.7297619047619047,
+     "gold_recall": 0.9142857142857143,
+     "section_hit": 0.9714285714285714,
+     "company_cover": 0.9857142857142858,
+     "candidate_recall": 0.9857142857142858,
+     "ms": 2223.2957600008895
+    },
+    "compare": {
+     "hit@1": 0.7,
+     "hit@3": 0.95,
+     "hit@4": 0.95,
+     "mrr": 0.8166666666666667,
+     "gold_recall": 0.85,
+     "section_hit": 1.0,
+     "company_cover": 0.95,
+     "candidate_recall": 0.975,
+     "ms": 2355.0564799988933
+    }
+   },
+   "questions": [
+    {
+     "id": "s001",
+     "type": "single",
+     "ms": 2096.437500003958,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "AAPL_2026_1A_0013",
+      "AAPL_2026_1A_0008",
+      "AAPL_2026_1A_0005",
+      "AAPL_2026_1A_0040"
+     ]
+    },
+    {
+     "id": "s002",
+     "type": "single",
+     "ms": 2081.966800004011,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ABBV_2025_1A_0001",
+      "ABBV_2025_1A_0004",
+      "ABBV_2025_1A_0026",
+      "ABBV_2025_1A_0002"
+     ]
+    },
+    {
+     "id": "s003",
+     "type": "single",
+     "ms": 2110.477499998524,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ABT_2025_1A_0009",
+      "ABT_2025_1A_0011",
+      "ABT_2025_1A_0008",
+      "ABT_2025_1A_0012"
+     ]
+    },
+    {
+     "id": "s004",
+     "type": "single",
+     "ms": 1990.953200001968,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ACN_2026_1A_0026",
+      "ACN_2026_1A_0025",
+      "ACN_2026_1A_0000",
+      "ACN_2026_1A_0001"
+     ]
+    },
+    {
+     "id": "s005",
+     "type": "single",
+     "ms": 2180.933899988304,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ADBE_2025_1A_0014",
+      "ADBE_2025_1A_0011",
+      "ADBE_2025_1A_0025",
+      "ADBE_2025_1A_0013"
+     ]
+    },
+    {
+     "id": "s006",
+     "type": "single",
+     "ms": 2289.293399997405,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "AAPL_2026_1A_0020",
+      "AAPL_2026_1A_0019",
+      "AAPL_2026_1A_0004",
+      "AAPL_2026_1A_0001"
+     ]
+    },
+    {
+     "id": "s007",
+     "type": "single",
+     "ms": 2199.1325999988476,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ABBV_2025_1A_0016",
+      "ABBV_2025_1A_0015",
+      "ABBV_2025_1A_0005",
+      "ABBV_2025_1_0021"
+     ]
+    },
+    {
+     "id": "s008",
+     "type": "single",
+     "ms": 2128.83210000291,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ABT_2025_1A_0015",
+      "ABT_2025_1A_0016",
+      "ABT_2025_1A_0000",
+      "ABT_2025_1A_0007"
+     ]
+    },
+    {
+     "id": "s009",
+     "type": "single",
+     "ms": 2089.572099997895,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ACN_2026_1A_0027",
+      "ACN_2026_1A_0009",
+      "ACN_2026_1_0009",
+      "ACN_2026_1A_0016"
+     ]
+    },
+    {
+     "id": "s010",
+     "type": "single",
+     "ms": 2198.3962999947835,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ADBE_2025_1A_0007",
+      "ADBE_2025_1A_0008",
+      "ADBE_2025_1A_0032",
+      "ADBE_2025_1A_0000"
+     ]
+    },
+    {
+     "id": "s011",
+     "type": "single",
+     "ms": 2223.2256999996025,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "AMD_2025_1A_0014",
+      "AMD_2025_1A_0013",
+      "AMD_2025_1A_0011",
+      "AMD_2025_1A_0012"
+     ]
+    },
+    {
+     "id": "s012",
+     "type": "single",
+     "ms": 2223.770399999921,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.3333333333333333,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "AMZN_2025_1A_0011",
+      "AMZN_2025_1A_0025",
+      "AMZN_2025_1A_0001",
+      "AMZN_2025_1A_0010"
+     ]
+    },
+    {
+     "id": "s013",
+     "type": "single",
+     "ms": 2011.5704000054393,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "AVGO_2025_1A_0036",
+      "AVGO_2025_1A_0039",
+      "AVGO_2025_1A_0038",
+      "AVGO_2025_1A_0042"
+     ]
+    },
+    {
+     "id": "s014",
+     "type": "single",
+     "ms": 2175.733100011712,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "AXP_2025_1A_0020",
+      "AXP_2025_1A_0019",
+      "AXP_2025_1A_0049",
+      "AXP_2025_1A_0042"
+     ]
+    },
+    {
+     "id": "s015",
+     "type": "single",
+     "ms": 2240.020299999742,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "BA_2025_1A_0004",
+      "BA_2025_1A_0006",
+      "BA_2025_1A_0003",
+      "BA_2025_7_0025"
+     ]
+    },
+    {
+     "id": "s016",
+     "type": "single",
+     "ms": 2191.6268000059063,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "CAT_2025_1A_0032",
+      "CAT_2025_1A_0031",
+      "CAT_2025_1A_0028",
+      "CAT_2025_1A_0029"
+     ]
+    },
+    {
+     "id": "s017",
+     "type": "single",
+     "ms": 2138.7194999988424,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "COST_2026_7A_0001",
+      "COST_2026_1A_0014",
+      "COST_2026_1A_0013",
+      "COST_2026_7A_0000"
+     ]
+    },
+    {
+     "id": "s018",
+     "type": "single",
+     "ms": 2149.8766000004252,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "CRM_2026_7A_0007",
+      "CRM_2026_1A_0026",
+      "CRM_2026_1A_0011",
+      "CRM_2026_1A_0000"
+     ]
+    },
+    {
+     "id": "s019",
+     "type": "single",
+     "ms": 2311.069100003806,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "CSCO_2026_1A_0013",
+      "CSCO_2026_1A_0015",
+      "CSCO_2026_1A_0016",
+      "CSCO_2026_1A_0002"
+     ]
+    },
+    {
+     "id": "s020",
+     "type": "single",
+     "ms": 2177.552100009052,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "CVX_2025_1A_0037",
+      "CVX_2025_1A_0009",
+      "CVX_2025_1A_0008",
+      "CVX_2025_1A_0038"
+     ]
+    },
+    {
+     "id": "s021",
+     "type": "single",
+     "ms": 2202.523600004497,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "DELL_2026_7_0038",
+      "DELL_2026_1A_0031",
+      "DELL_2026_1A_0017",
+      "DELL_2026_1A_0015"
+     ]
+    },
+    {
+     "id": "s022",
+     "type": "single",
+     "ms": 2175.4192000080366,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "DIS_2026_1A_0008",
+      "DIS_2026_1A_0000",
+      "DIS_2026_1A_0009",
+      "DIS_2026_7A_0000"
+     ]
+    },
+    {
+     "id": "s023",
+     "type": "single",
+     "ms": 2272.8107000002638,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "F_2025_1A_0035",
+      "F_2025_1A_0034",
+      "F_2025_7_0002",
+      "F_2025_1A_0031"
+     ]
+    },
+    {
+     "id": "s024",
+     "type": "single",
+     "ms": 2398.3422000019345,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "GM_2025_1A_0027",
+      "GM_2025_1A_0028",
+      "GM_2025_1A_0009",
+      "GM_2025_1A_0026"
+     ]
+    },
+    {
+     "id": "s025",
+     "type": "single",
+     "ms": 2313.853300001938,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "GOOGL_2025_1A_0007",
+      "GOOGL_2025_1A_0037",
+      "GOOGL_2025_1A_0012",
+      "GOOGL_2025_1A_0015"
+     ]
+    },
+    {
+     "id": "s026",
+     "type": "single",
+     "ms": 2202.0384000061313,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "GS_2025_1A_0052",
+      "GS_2025_1A_0051",
+      "GS_2025_1A_0074",
+      "GS_2025_1A_0040"
+     ]
+    },
+    {
+     "id": "s027",
+     "type": "single",
+     "ms": 2301.817300001858,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "HD_2026_1A_0032",
+      "HD_2026_1A_0031",
+      "HD_2026_1A_0035",
+      "HD_2026_1A_0026"
+     ]
+    },
+    {
+     "id": "s028",
+     "type": "single",
+     "ms": 2183.662600000389,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "HON_2025_1A_0020",
+      "HON_2025_1A_0019",
+      "HON_2025_8_0129",
+      "HON_2025_1A_0018"
+     ]
+    },
+    {
+     "id": "s029",
+     "type": "single",
+     "ms": 2147.67770000617,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "HPQ_2025_1A_0030",
+      "HPQ_2025_7_0002",
+      "HPQ_2025_1A_0031",
+      "HPQ_2025_7_0004"
+     ]
+    },
+    {
+     "id": "s030",
+     "type": "single",
+     "ms": 2129.080900005647,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "JNJ_2025_1A_0017",
+      "JNJ_2025_1A_0016",
+      "JNJ_2025_1A_0015",
+      "JNJ_2025_1A_0004"
+     ]
+    },
+    {
+     "id": "s031",
+     "type": "single",
+     "ms": 2367.8855000034673,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 0.0,
+     "company_cover": 0.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 0.0,
+     "retrieved": [
+      "PG_2026_1A_0016",
+      "PG_2026_1A_0015",
+      "DELL_2026_1A_0024",
+      "AMD_2025_7_0017"
+     ]
+    },
+    {
+     "id": "s032",
+     "type": "single",
+     "ms": 2077.435700004571,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "LLY_2025_1_0037",
+      "LLY_2025_1A_0033",
+      "LLY_2025_1A_0028",
+      "LLY_2025_1A_0032"
+     ]
+    },
+    {
+     "id": "s033",
+     "type": "single",
+     "ms": 2217.783200001577,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "LMT_2025_1A_0035",
+      "LMT_2025_1A_0034",
+      "LMT_2025_8_0096",
+      "LMT_2025_8_0095"
+     ]
+    },
+    {
+     "id": "s034",
+     "type": "single",
+     "ms": 2113.196500009508,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "MA_2025_1A_0024",
+      "MA_2025_1A_0021",
+      "MA_2025_1A_0023",
+      "MA_2025_1A_0022"
+     ]
+    },
+    {
+     "id": "s035",
+     "type": "single",
+     "ms": 2169.048299998394,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "MCD_2025_1A_0018",
+      "MCD_2025_1A_0017",
+      "MCD_2025_1A_0019",
+      "MCD_2025_1A_0006"
+     ]
+    },
+    {
+     "id": "s036",
+     "type": "single",
+     "ms": 2264.109899988398,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "META_2025_1A_0071",
+      "META_2025_1A_0081",
+      "META_2025_1A_0002",
+      "META_2025_1A_0068"
+     ]
+    },
+    {
+     "id": "s037",
+     "type": "single",
+     "ms": 2094.5712000102503,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "MRK_2025_1A_0042",
+      "MRK_2025_1A_0008",
+      "MRK_2025_1A_0032",
+      "MRK_2025_1A_0009"
+     ]
+    },
+    {
+     "id": "s038",
+     "type": "single",
+     "ms": 2288.7039999914123,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "MS_2025_1A_0032",
+      "MS_2025_1A_0033",
+      "MS_2025_1A_0007",
+      "MS_2025_1A_0031"
+     ]
+    },
+    {
+     "id": "s039",
+     "type": "single",
+     "ms": 2271.115000010468,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "MSFT_2026_1A_0033",
+      "MSFT_2026_1A_0030",
+      "MSFT_2026_1A_0028",
+      "MSFT_2026_1A_0019"
+     ]
+    },
+    {
+     "id": "s040",
+     "type": "single",
+     "ms": 2206.821300002048,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "NFLX_2025_1A_0034",
+      "NFLX_2025_1A_0004",
+      "NFLX_2025_1A_0033",
+      "NFLX_2025_1A_0026"
+     ]
+    },
+    {
+     "id": "s041",
+     "type": "single",
+     "ms": 2197.5381999945967,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "NKE_2026_1A_0008",
+      "NKE_2026_1A_0009",
+      "NKE_2026_1A_0007",
+      "NKE_2026_1A_0017"
+     ]
+    },
+    {
+     "id": "s042",
+     "type": "single",
+     "ms": 2189.6535999985645,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "NVDA_2026_1A_0048",
+      "NVDA_2026_1A_0047",
+      "NVDA_2026_1A_0041",
+      "NVDA_2026_1A_0036"
+     ]
+    },
+    {
+     "id": "s043",
+     "type": "single",
+     "ms": 2204.2056000063894,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ORCL_2026_1A_0006",
+      "ORCL_2026_1A_0008",
+      "ORCL_2026_1A_0007",
+      "ORCL_2026_1A_0020"
+     ]
+    },
+    {
+     "id": "s044",
+     "type": "single",
+     "ms": 2317.8780999878654,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "PEP_2025_1_0017",
+      "PEP_2025_1A_0020",
+      "PEP_2025_1A_0019",
+      "PEP_2025_1A_0018"
+     ]
+    },
+    {
+     "id": "s045",
+     "type": "single",
+     "ms": 2183.6947000119835,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 1.0,
+     "mrr": 0.25,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "PG_2026_1A_0004",
+      "PG_2026_1A_0003",
+      "PG_2026_1A_0002",
+      "PG_2026_1A_0005"
+     ]
+    },
+    {
+     "id": "s046",
+     "type": "single",
+     "ms": 2117.801399988821,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "QCOM_2026_1A_0033",
+      "QCOM_2026_1A_0032",
+      "QCOM_2026_1A_0024",
+      "QCOM_2026_1A_0027"
+     ]
+    },
+    {
+     "id": "s047",
+     "type": "single",
+     "ms": 2245.100000000093,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "SBUX_2026_1A_0031",
+      "SBUX_2026_1A_0030",
+      "SBUX_2026_1A_0011",
+      "SBUX_2026_1A_0007"
+     ]
+    },
+    {
+     "id": "s048",
+     "type": "single",
+     "ms": 2243.353100013337,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "T_2025_1A_0019",
+      "T_2025_7_0026",
+      "T_2025_1A_0000",
+      "T_2025_1A_0003"
+     ]
+    },
+    {
+     "id": "s049",
+     "type": "single",
+     "ms": 2282.4468000035267,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "TGT_2026_1A_0022",
+      "TGT_2026_1A_0021",
+      "TGT_2026_1A_0025",
+      "TGT_2026_1A_0007"
+     ]
+    },
+    {
+     "id": "s050",
+     "type": "single",
+     "ms": 2198.8737000065157,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "TSLA_2025_1A_0004",
+      "TSLA_2025_1A_0000",
+      "TSLA_2025_1A_0002",
+      "TSLA_2025_1A_0001"
+     ]
+    },
+    {
+     "id": "s051",
+     "type": "single",
+     "ms": 2233.7686000100803,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "TXN_2025_1A_0001",
+      "TXN_2025_1A_0000",
+      "TXN_2025_1A_0006",
+      "TXN_2025_1A_0003"
+     ]
+    },
+    {
+     "id": "s052",
+     "type": "single",
+     "ms": 2121.2265999929514,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "UNH_2025_1A_0003",
+      "UNH_2025_1A_0002",
+      "UNH_2025_8_0018",
+      "UNH_2025_8_0019"
+     ]
+    },
+    {
+     "id": "s053",
+     "type": "single",
+     "ms": 2139.2236999963643,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "UPS_2025_1A_0013",
+      "UPS_2025_1A_0000",
+      "UPS_2025_1A_0010",
+      "UPS_2025_7A_0000"
+     ]
+    },
+    {
+     "id": "s054",
+     "type": "single",
+     "ms": 2054.3441999907373,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 1.0,
+     "mrr": 0.25,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "VZ_2025_1A_0003",
+      "VZ_2025_1A_0002",
+      "VZ_2025_7_0057",
+      "VZ_2025_1A_0000"
+     ]
+    },
+    {
+     "id": "s055",
+     "type": "single",
+     "ms": 2190.5491999932565,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.3333333333333333,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "AAPL_2026_7A_0000",
+      "AAPL_2026_7A_0001",
+      "AAPL_2026_8_0017",
+      "AAPL_2026_8_0016"
+     ]
+    },
+    {
+     "id": "s056",
+     "type": "single",
+     "ms": 2257.2309999959543,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ABBV_2025_8_0037",
+      "ABBV_2025_8_0036",
+      "ABBV_2025_8_0033",
+      "ABBV_2025_7_0024"
+     ]
+    },
+    {
+     "id": "s057",
+     "type": "single",
+     "ms": 2387.963800007128,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ABT_2025_8_0069",
+      "ABT_2025_8_0074",
+      "ABT_2025_8_0075",
+      "ABT_2025_8_0070"
+     ]
+    },
+    {
+     "id": "s058",
+     "type": "single",
+     "ms": 2405.3149999963352,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.3333333333333333,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ACN_2026_1_0001",
+      "ACN_2026_1_0000",
+      "ACN_2026_1_0009",
+      "ACN_2026_7_0019"
+     ]
+    },
+    {
+     "id": "s059",
+     "type": "single",
+     "ms": 2312.848200002918,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.3333333333333333,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ADBE_2025_1A_0002",
+      "ADBE_2025_1A_0001",
+      "ADBE_2025_1_0008",
+      "ADBE_2025_1_0007"
+     ]
+    },
+    {
+     "id": "s060",
+     "type": "single",
+     "ms": 2407.2357999975793,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "AMD_2025_1_0006",
+      "AMD_2025_1_0007",
+      "AMD_2025_1_0008",
+      "AMD_2025_1_0013"
+     ]
+    },
+    {
+     "id": "s061",
+     "type": "single",
+     "ms": 2300.0992000015685,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "AMZN_2025_7A_0000",
+      "AMZN_2025_7_0004",
+      "AMZN_2025_7A_0002",
+      "AMZN_2025_7_0025"
+     ]
+    },
+    {
+     "id": "s062",
+     "type": "single",
+     "ms": 2301.8791999929817,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "AVGO_2025_8_0074",
+      "AVGO_2025_8_0075",
+      "AVGO_2025_7_0001",
+      "AVGO_2025_8_0034"
+     ]
+    },
+    {
+     "id": "s063",
+     "type": "single",
+     "ms": 2342.478899998241,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 0.0,
+     "company_cover": 1.0,
+     "candidate_recall": 0.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "BA_2025_1A_0021",
+      "BA_2025_1A_0020",
+      "BA_2025_1A_0011",
+      "BA_2025_1A_0006"
+     ]
+    },
+    {
+     "id": "s064",
+     "type": "single",
+     "ms": 2319.673199992394,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "CAT_2025_5_0001",
+      "CAT_2025_8_0088",
+      "CAT_2025_7_0029",
+      "CAT_2025_8_0013"
+     ]
+    },
+    {
+     "id": "s065",
+     "type": "single",
+     "ms": 2305.3103999991436,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "COST_2026_8_0042",
+      "COST_2026_8_0032",
+      "COST_2026_8_0031",
+      "COST_2026_8_0041"
+     ]
+    },
+    {
+     "id": "s066",
+     "type": "single",
+     "ms": 2316.454200001317,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "CRM_2026_7_0009",
+      "CRM_2026_8_0015",
+      "CRM_2026_8_0016",
+      "CRM_2026_7_0008"
+     ]
+    },
+    {
+     "id": "s067",
+     "type": "single",
+     "ms": 2389.806999999564,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "CSCO_2026_7_0014",
+      "CSCO_2026_7_0025",
+      "CSCO_2026_8_0088",
+      "CSCO_2026_7_0024"
+     ]
+    },
+    {
+     "id": "s068",
+     "type": "single",
+     "ms": 2386.0023000015644,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "CVX_2025_1_0006",
+      "CVX_2025_1A_0150",
+      "CVX_2025_1A_0146",
+      "CVX_2025_8_0016"
+     ]
+    },
+    {
+     "id": "s069",
+     "type": "single",
+     "ms": 2357.990000004065,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "DELL_2026_8_0020",
+      "DELL_2026_8_0021",
+      "DELL_2026_8_0053",
+      "DELL_2026_8_0052"
+     ]
+    },
+    {
+     "id": "s070",
+     "type": "single",
+     "ms": 2313.7015999964206,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 1.0,
+     "mrr": 0.25,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "DIS_2026_7_0003",
+      "DIS_2026_7_0005",
+      "DIS_2026_7_0006",
+      "DIS_2026_7_0012"
+     ]
+    },
+    {
+     "id": "c001",
+     "type": "compare",
+     "ms": 2272.7077000017744,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "UPS_2025_7_0056",
+      "T_2025_1A_0000",
+      "UPS_2025_1A_0015",
+      "T_2025_8_0075"
+     ]
+    },
+    {
+     "id": "c002",
+     "type": "compare",
+     "ms": 2312.8436999977566,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 0.5,
+     "section_hit": 1.0,
+     "company_cover": 0.0,
+     "candidate_recall": 0.5,
+     "detected_companies": 0.0,
+     "retrieved": [
+      "PEP_2025_7_0040",
+      "PEP_2025_7_0000",
+      "PEP_2025_7_0153",
+      "PEP_2025_7_0044"
+     ]
+    },
+    {
+     "id": "c003",
+     "type": "compare",
+     "ms": 2242.7411999960896,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.3333333333333333,
+     "gold_recall": 0.5,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "TXN_2025_1A_0001",
+      "AMZN_2025_1A_0006",
+      "TXN_2025_1A_0000",
+      "AMZN_2025_7_0012"
+     ]
+    },
+    {
+     "id": "c004",
+     "type": "compare",
+     "ms": 2328.3373000012944,
+     "hit@1": 0.0,
+     "hit@3": 0.0,
+     "hit@4": 0.0,
+     "mrr": 0.0,
+     "gold_recall": 0.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "NFLX_2025_7A_0001",
+      "GOOGL_2025_1A_0014",
+      "NFLX_2025_7_0000",
+      "GOOGL_2025_7_0000"
+     ]
+    },
+    {
+     "id": "c005",
+     "type": "compare",
+     "ms": 2286.0235999978613,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "CAT_2025_1A_0011",
+      "HON_2025_1A_0033",
+      "CAT_2025_1C_0002",
+      "HON_2025_1A_0031"
+     ]
+    },
+    {
+     "id": "c006",
+     "type": "compare",
+     "ms": 2258.571899990784,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "NKE_2026_7_0032",
+      "ADBE_2025_7_0022",
+      "NKE_2026_7_0033",
+      "ADBE_2025_7_0021"
+     ]
+    },
+    {
+     "id": "c007",
+     "type": "compare",
+     "ms": 2195.973599998979,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "GS_2025_1A_0062",
+      "ACN_2026_1A_0017",
+      "GS_2025_1_0020",
+      "ACN_2026_1A_0001"
+     ]
+    },
+    {
+     "id": "c008",
+     "type": "compare",
+     "ms": 2195.635099997162,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 0.5,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ACN_2026_7_0003",
+      "ORCL_2026_7_0017",
+      "ACN_2026_7_0017",
+      "ORCL_2026_7_0022"
+     ]
+    },
+    {
+     "id": "c009",
+     "type": "compare",
+     "ms": 2180.1107000064803,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 0.5,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "VZ_2025_1_0021",
+      "T_2025_1A_0016",
+      "VZ_2025_1A_0004",
+      "T_2025_1A_0015"
+     ]
+    },
+    {
+     "id": "c010",
+     "type": "compare",
+     "ms": 2140.769100005855,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "GM_2025_7_0021",
+      "TMO_2025_7_0008",
+      "GM_2025_1A_0020",
+      "TMO_2025_1_0005"
+     ]
+    },
+    {
+     "id": "c011",
+     "type": "compare",
+     "ms": 2084.540500000003,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "UNH_2025_1A_0020",
+      "COST_2026_1A_0010",
+      "UNH_2025_1A_0019",
+      "COST_2026_1A_0009"
+     ]
+    },
+    {
+     "id": "c012",
+     "type": "compare",
+     "ms": 2348.444899995229,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "COST_2026_7_0003",
+      "PG_2026_7_0015",
+      "COST_2026_7_0002",
+      "PG_2026_7_0016"
+     ]
+    },
+    {
+     "id": "c013",
+     "type": "compare",
+     "ms": 2293.076600006316,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "LMT_2025_1A_0027",
+      "AXP_2025_1A_0024",
+      "LMT_2025_1A_0026",
+      "AXP_2025_1A_0025"
+     ]
+    },
+    {
+     "id": "c014",
+     "type": "compare",
+     "ms": 2314.428699988639,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "AAPL_2026_7_0005",
+      "CSCO_2026_7_0021",
+      "AAPL_2026_1A_0037",
+      "CSCO_2026_7_0020"
+     ]
+    },
+    {
+     "id": "c015",
+     "type": "compare",
+     "ms": 2728.35039999336,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "NVDA_2026_7_0006",
+      "SBUX_2026_1A_0016",
+      "NVDA_2026_1A_0018",
+      "SBUX_2026_1A_0015"
+     ]
+    },
+    {
+     "id": "c016",
+     "type": "compare",
+     "ms": 2661.2940000050003,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ABBV_2025_7_0025",
+      "MRK_2025_7_0074",
+      "ABBV_2025_8_0104",
+      "MRK_2025_8_0015"
+     ]
+    },
+    {
+     "id": "c017",
+     "type": "compare",
+     "ms": 2659.4659999973373,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "HPQ_2025_1A_0042",
+      "ORCL_2026_1A_0051",
+      "HPQ_2025_7_0024",
+      "ORCL_2026_1A_0050"
+     ]
+    },
+    {
+     "id": "c018",
+     "type": "compare",
+     "ms": 2582.8507999976864,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "ABT_2025_7_0039",
+      "PEP_2025_7_0082",
+      "ABT_2025_8_0013",
+      "PEP_2025_7_0081"
+     ]
+    },
+    {
+     "id": "c019",
+     "type": "compare",
+     "ms": 2428.730799991172,
+     "hit@1": 1.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 1.0,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "META_2025_1A_0092",
+      "GOOGL_2025_1A_0020",
+      "META_2025_1A_0093",
+      "GOOGL_2025_1A_0019"
+     ]
+    },
+    {
+     "id": "c020",
+     "type": "compare",
+     "ms": 2586.233000009088,
+     "hit@1": 0.0,
+     "hit@3": 1.0,
+     "hit@4": 1.0,
+     "mrr": 0.5,
+     "gold_recall": 1.0,
+     "section_hit": 1.0,
+     "company_cover": 1.0,
+     "candidate_recall": 1.0,
+     "detected_companies": 1.0,
+     "retrieved": [
+      "GOOGL_2025_8_0031",
+      "ADBE_2025_7_0012",
+      "GOOGL_2025_7_0013",
+      "ADBE_2025_7_0009"
+     ]
+    }
+   ]
+  }
+ }
+}
