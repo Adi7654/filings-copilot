@@ -29,6 +29,9 @@ EVAL_CALL_INTERVAL_S = float(os.getenv("EVAL_CALL_INTERVAL_S", "4"))
 # Cap on the judge's reply length. Groq's free tier limits some models (e.g. Qwen) to 1,000 output
 # tokens per minute, and rejects any request that *might* exceed it.
 EVAL_JUDGE_MAX_TOKENS = int(os.getenv("EVAL_JUDGE_MAX_TOKENS", "900"))
+# Thinking models (e.g. Qwen) can spend the whole output cap reasoning privately and return an empty
+# reply. "none" turns that off for the judge; models that don't accept it simply ignore the setting.
+EVAL_JUDGE_REASONING_EFFORT = os.getenv("EVAL_JUDGE_REASONING_EFFORT", "none")
 # Judge fallbacks. Empty by default: one consistent judge matters more than finishing in one go.
 EVAL_JUDGE_FALLBACK_MODELS = [m.strip() for m in os.getenv("EVAL_JUDGE_FALLBACK_MODELS", "").split(",") if m.strip()]
 
@@ -79,7 +82,7 @@ class BadJSONError(ValueError):
 
 
 def json_chat(system: str, user: str, model: str, max_tokens: int | None = None,
-              fallbacks: list[str] | None = None) -> dict:
+              fallbacks: list[str] | None = None, reasoning_effort: str | None = None) -> dict:
     """Paced LLM call that must return a JSON object; one retry if the JSON is malformed.
 
     The returned dict has "_model": the model that actually answered (a fallback may have).
@@ -88,12 +91,14 @@ def json_chat(system: str, user: str, model: str, max_tokens: int | None = None,
     for attempt in range(2):
         pace()
         reply = llm.chat(messages, model=model, temperature=0.2, json_mode=True, max_tokens=max_tokens,
+                         reasoning_effort=reasoning_effort,
                          fallbacks=EVAL_FALLBACK_MODELS if fallbacks is None else fallbacks)
         try:
             return {**parse_json(reply.text), "_model": reply.model}
         except (json.JSONDecodeError, ValueError):
             if attempt == 1:
-                raise BadJSONError(f"{reply.model} returned invalid JSON twice: {reply.text[:150]!r}")
+                why = " (cut off by the token cap)" if reply.finish_reason == "length" else ""
+                raise BadJSONError(f"{reply.model} returned invalid JSON twice{why}: {reply.text[:150]!r}")
             print("  (malformed JSON from model, retrying once)", file=sys.stderr)
     raise AssertionError("unreachable")
 

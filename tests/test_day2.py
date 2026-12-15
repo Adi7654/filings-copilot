@@ -197,7 +197,7 @@ def test_chat_falls_back_when_main_model_overloaded(monkeypatch):
     import app.llm as L
     calls = []
 
-    def fake_complete(messages, model, temperature, max_retries=4):
+    def fake_complete(messages, model, temperature, max_retries=4, **kw):
         calls.append(model)
         if model == "main":
             raise FakeAPIError(503, "The model is overloaded.")
@@ -212,7 +212,7 @@ def test_chat_falls_back_when_main_model_overloaded(monkeypatch):
 def test_chat_does_not_fall_back_on_bad_request(monkeypatch):
     import app.llm as L
 
-    def fake_complete(messages, model, temperature, max_retries=4):
+    def fake_complete(messages, model, temperature, max_retries=4, **kw):
         raise FakeAPIError(400, "Invalid model name")
 
     monkeypatch.setattr(L, "_complete", fake_complete)

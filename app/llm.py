@@ -23,18 +23,30 @@ class LLMReply:
     latency_ms: float
     input_tokens: int | None
     output_tokens: int | None
+    finish_reason: str | None = None   # "length" = cut off by the token cap
 
 
-@lru_cache(maxsize=2)
-def client(max_retries: int = 4):
+def parse_model(spec: str) -> tuple[str, str]:
+    """'groq:openai/gpt-oss-120b' -> ('groq', 'openai/gpt-oss-120b'); plain names use LLM_PROVIDER.
+
+    Lets fallback lists and eval settings mix providers, e.g. a Gemini model backed up by Groq.
+    """
+    prefix, sep, rest = spec.partition(":")
+    if sep and prefix.lower() in PROVIDERS:
+        return prefix.lower(), rest
+    return LLM_PROVIDER, spec
+
+
+@lru_cache(maxsize=8)
+def client(max_retries: int = 4, provider: str = LLM_PROVIDER):
     from openai import OpenAI
 
-    if LLM_PROVIDER not in PROVIDERS:
-        sys.exit(f"LLM_PROVIDER must be one of {sorted(PROVIDERS)}, got '{LLM_PROVIDER}'")
-    cfg = PROVIDERS[LLM_PROVIDER]
+    if provider not in PROVIDERS:
+        sys.exit(f"Provider must be one of {sorted(PROVIDERS)}, got '{provider}'")
+    cfg = PROVIDERS[provider]
     key = os.getenv(cfg["key_env"])
     if not key:
-        sys.exit(f"Set {cfg['key_env']} in .env (LLM_PROVIDER={LLM_PROVIDER})")
+        sys.exit(f"Set {cfg['key_env']} in .env (needed for provider '{provider}')")
     # max_retries: the SDK backs off and retries on 429 rate limits and 5xx errors.
     return OpenAI(api_key=key, base_url=cfg["base_url"], max_retries=max_retries, timeout=120)
 
@@ -55,21 +67,52 @@ def describe_error(err: Exception) -> str:
     return f"{code or type(err).__name__}: {msg or err}"
 
 
-def _complete(messages, model, temperature, max_retries=4):
-    kwargs = {"model": model, "messages": messages, "temperature": temperature}
-    if LLM_REASONING_EFFORT:
-        kwargs["reasoning_effort"] = LLM_REASONING_EFFORT
-    return client(max_retries).chat.completions.create(**kwargs)
+_NO_REASONING_EFFORT: set[str] = set()   # models that rejected the setting; not sent to them again
 
 
-def chat(messages: list[dict], model: str = LLM_MODEL, temperature: float = LLM_TEMPERATURE) -> LLMReply:
-    """Call the main model; if it is overloaded or rate-limited, try LLM_FALLBACK_MODELS in order."""
-    models = [model] + [m for m in LLM_FALLBACK_MODELS if m != model]
+def _complete(messages, model, temperature, max_retries=4, json_mode=False, max_tokens=None,
+              reasoning_effort=None):
+    """reasoning_effort: None = use LLM_REASONING_EFFORT; "" = don't send; else that value
+    (e.g. "none" turns off a thinking model's private reasoning, so the whole budget goes to the answer)."""
+    provider, name = parse_model(model)
+    kwargs = {"model": name, "messages": messages, "temperature": temperature}
+    if max_tokens:
+        kwargs["max_tokens"] = max_tokens   # some free tiers cap output tokens per minute (e.g. 1,000)
+    effort = LLM_REASONING_EFFORT if reasoning_effort is None else reasoning_effort
+    if effort and model not in _NO_REASONING_EFFORT:
+        kwargs["reasoning_effort"] = effort
+    if json_mode:
+        kwargs["response_format"] = {"type": "json_object"}
+    try:
+        return client(max_retries, provider).chat.completions.create(**kwargs)
+    except Exception as e:
+        # Some models (e.g. several on Groq) don't accept reasoning_effort: retry once without it.
+        if "reasoning_effort" in kwargs and getattr(e, "status_code", None) == 400 and "reasoning_effort" in str(e):
+            _NO_REASONING_EFFORT.add(model)
+            kwargs.pop("reasoning_effort")
+            return client(max_retries, provider).chat.completions.create(**kwargs)
+        # Groq rejects output that fails its JSON check; retry as plain text (the caller parses the JSON).
+        if json_mode and getattr(e, "status_code", None) == 400 and "json" in str(e).lower():
+            kwargs.pop("response_format", None)
+            return client(max_retries, provider).chat.completions.create(**kwargs)
+        raise
+
+
+def chat(messages: list[dict], model: str = LLM_MODEL, temperature: float = LLM_TEMPERATURE,
+         fallbacks: list[str] | None = None, json_mode: bool = False, max_tokens: int | None = None,
+         reasoning_effort: str | None = None) -> LLMReply:
+    """Call the main model; if it is overloaded or rate-limited, try the fallback models in order.
+
+    Model names may carry a provider prefix ("groq:openai/gpt-oss-120b"); see parse_model.
+    """
+    fallbacks = LLM_FALLBACK_MODELS if fallbacks is None else fallbacks
+    models = [model] + [m for m in fallbacks if m != model]
     t0 = time.perf_counter()
     for i, m in enumerate(models):
         try:
             # Fewer retries when a fallback is waiting, so we switch quickly.
-            resp = _complete(messages, m, temperature, max_retries=4 if i == len(models) - 1 else 1)
+            resp = _complete(messages, m, temperature, max_retries=4 if i == len(models) - 1 else 1,
+                             json_mode=json_mode, max_tokens=max_tokens, reasoning_effort=reasoning_effort)
             break
         except Exception as e:
             if i == len(models) - 1 or not _is_overloaded(e):
@@ -79,7 +122,8 @@ def chat(messages: list[dict], model: str = LLM_MODEL, temperature: float = LLM_
     usage = resp.usage
     return LLMReply(
         text=(resp.choices[0].message.content or "").strip(),
-        model=resp.model or m,
+        finish_reason=getattr(resp.choices[0], "finish_reason", None),
+        model=m if ":" in m else (resp.model or m),
         latency_ms=latency,
         input_tokens=getattr(usage, "prompt_tokens", None),
         output_tokens=getattr(usage, "completion_tokens", None),
@@ -111,11 +155,14 @@ if __name__ == "__main__":
     print(f"Provider: {LLM_PROVIDER} | Model: {LLM_MODEL} | Fallbacks: {LLM_FALLBACK_MODELS or 'none'}")
     if a.list_models or a.probe:
         names = list_models()
-        flash = [n for n in names if "flash" in n.lower() and not any(x in n.lower() for x in ("image", "tts", "audio", "live", "embedding"))]
+        not_chat = ("image", "tts", "audio", "live", "embedding", "whisper", "orpheus", "guard", "safeguard")
+        chat_models = [n for n in names if not any(x in n.lower() for x in not_chat)]
+        # Gemini lists many models; keep its Flash family. Other providers: all chat models.
+        flash = [n for n in chat_models if "flash" in n.lower()] if LLM_PROVIDER == "gemini" else chat_models
         if a.list_models:
             print("\n".join(flash or names))
         else:
-            print(f"Probing {len(flash)} Flash models (one request each)...")
+            print(f"Probing {len(flash)} chat models (one request each)...")
             probe(flash or names)
     else:
         try:

@@ -27,6 +27,7 @@ from app.rag import answer, cited_numbers, normalize_citations
 from app.retrieval import embedder, reranker
 from app.settings import LLM_MODEL, TOP_K
 from evals.common import (CACHE_DIR, BadJSONError, EVAL_JUDGE_FALLBACK_MODELS, EVAL_JUDGE_MAX_TOKENS, EVAL_JUDGE_MODEL,
+                          EVAL_JUDGE_REASONING_EFFORT,
                           QUESTIONS_PATH, RESULTS_DIR, append_jsonl, json_chat, pace, read_jsonl,
                           stopped_early)
 from ingest.db import connect
@@ -71,7 +72,7 @@ def judge(q: dict, result: dict) -> dict:
         unanswerable_rule=UNANSWERABLE_RULE if q["type"] == "unanswerable" else "",
     )
     return json_chat(JUDGE_SYSTEM, prompt, EVAL_JUDGE_MODEL, max_tokens=EVAL_JUDGE_MAX_TOKENS,
-                     fallbacks=EVAL_JUDGE_FALLBACK_MODELS)
+                     fallbacks=EVAL_JUDGE_FALLBACK_MODELS, reasoning_effort=EVAL_JUDGE_REASONING_EFFORT)
 
 
 def run(cache_path, limit: int | None, k: int, types: list[str] | None = None) -> None:

@@ -51,6 +51,7 @@ class RetrievalResult:
     tickers: list[str]
     timings_ms: dict[str, float] = field(default_factory=dict)
     search_query: str = ""
+    candidate_ids: list[str] = field(default_factory=list)  # everything the reranker chose from
 
 
 # --- models (loaded once, on first use) ----------------------------------------------------
@@ -148,8 +149,17 @@ def known_tickers(cur) -> set[str]:
 
 
 # --- main entry point -----------------------------------------------------------------------
+MODES = ("vector", "keyword", "hybrid", "hybrid_rerank")
+
+
 def retrieve(question: str, k: int = TOP_K, tickers: list[str] | None = None,
-             fiscal_year: int | None = None, embed_model=None, rerank_model=None) -> RetrievalResult:
+             fiscal_year: int | None = None, embed_model=None, rerank_model=None,
+             mode: str = "hybrid_rerank", candidates: int | None = None) -> RetrievalResult:
+    """mode: which retrieval stages to use (the evaluation compares them).
+    candidates: how many passages each search returns per company (default CANDIDATES_PER_SEARCH).
+    """
+    if mode not in MODES:
+        raise ValueError(f"mode must be one of {MODES}")
     timings = {}
     conn = connect()
     try:
@@ -171,20 +181,25 @@ def retrieve(question: str, k: int = TOP_K, tickers: list[str] | None = None,
         # One search per named company (or one unfiltered search if none named).
         scopes = [[t] for t in tickers] if tickers else [None]
         per_scope = []
-        n = CANDIDATES_PER_SEARCH if len(scopes) == 1 else max(10, CANDIDATES_PER_SEARCH // len(scopes))
+        total = candidates or CANDIDATES_PER_SEARCH
+        n = total if len(scopes) == 1 else max(10, total // len(scopes))
         for scope in scopes:
-            fused = rrf_fuse(
-                vector_search(cur, qvec, n, scope, fiscal_year),
-                keyword_search(cur, topic, n, scope, fiscal_year),
-            )
+            vec = vector_search(cur, qvec, n, scope, fiscal_year) if mode != "keyword" else []
+            kw = keyword_search(cur, topic, n, scope, fiscal_year) if mode != "vector" else []
+            fused = rrf_fuse(vec, kw) if mode.startswith("hybrid") else (vec or kw)
             per_scope.append(fused[:n])
         timings["search_ms"] = (time.perf_counter() - t0) * 1000
     finally:
         conn.close()
 
+    candidate_ids = [c.chunk_id for group in per_scope for c in group]
     t0 = time.perf_counter()
-    reranked = [rerank(topic, group, rerank_model) for group in per_scope]
+    if mode == "hybrid_rerank":
+        ranked = [rerank(topic, list(group), rerank_model) for group in per_scope]
+    else:
+        ranked = per_scope
     timings["rerank_ms"] = (time.perf_counter() - t0) * 1000
 
-    chunks = interleave(reranked, k)
-    return RetrievalResult(chunks=chunks, tickers=tickers, timings_ms=timings, search_query=topic)
+    chunks = interleave(ranked, k)
+    return RetrievalResult(chunks=chunks, tickers=tickers, timings_ms=timings, search_query=topic,
+                           candidate_ids=candidate_ids)

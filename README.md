@@ -14,7 +14,7 @@ A retrieval-augmented (RAG) assistant for financial analysts. Ask a question in 
 |---|---|---|
 | 1 | Ingest 10-Ks from SEC EDGAR, parse into sections, chunk, embed into Postgres + pgvector | ✅ Done |
 | 2 | Hybrid retrieval, reranking, cited LLM answers, FastAPI service | ✅ Done |
-| 3 | Evaluation set (~100 questions), retrieval recall@k, answer faithfulness | Planned |
+| 3 | Evaluation set (100 questions), retrieval metrics across 4 modes, LLM-judged answer quality | ✅ Done |
 | 4 | Fine-tune a small language model (QLoRA) on LLM-distilled data | Planned |
 | 5 | SLM serving + router (simple queries → SLM, complex → LLM), cost/latency benchmarks | Planned |
 | 6 | Next.js frontend, Docker Compose, deployment | Planned |
@@ -30,16 +30,58 @@ EDGAR API ─► raw 10-K HTML ─► section parser ─► paragraph-aware chun
 ANSWER (Day 2)
 question ─► detect companies ─► per company, topic only:
                                   vector search ──┐
-                                  keyword search ─┴─► RRF fusion ─► cross-encoder rerank ─► top 6
-                                                                                              │
-                         cited answer ◄── Gemini (Flash-Lite, with fallback models) ◄──────────┘
+                                  keyword search ─┴─► RRF fusion ─► cross-encoder rerank ─► top 4
+                                                     (15 candidates per company)              │
+                 cited answer ◄── LLM: Groq gpt-oss-120b (or Gemini), with fallback models ◄──┘
+
+EVALUATE (Day 3)
+100 questions (gold passage known) ─► retrieval metrics per mode (no LLM)
+                                  └─► full pipeline ─► LLM judge (different model family) ─► faithfulness, correctness
 ```
 
-## Results so far
+## Results
+
+### Evaluation (Day 3)
+
+**Question set:** 100 questions written from sampled passages, so the source passage ("gold") of each is known: 70 single-company, 20 two-company comparisons, 10 unanswerable (companies not in the corpus, or information a 10-K doesn't contain). Reviewed by hand; one ambiguous question rewritten.
+
+**Retrieval** (90 answerable questions, no LLM involved; [full results](evals/results/retrieval.md)):
+
+| Mode | Hit@1 | Hit@4 | MRR | Right company + section in top 4 | ms / query |
+|---|---|---|---|---|---|
+| Vector only | 66% | 88% | 0.75 | 96% | 135 |
+| Keyword only | 39% | 76% | 0.54 | 92% | 139 |
+| Hybrid (RRF) | 61% | 83% | 0.71 | 97% | 71 |
+| Hybrid + rerank, 30 candidates | 61% | **92%** | 0.75 | 98% | 2,253 |
+| **Hybrid + rerank, 15 candidates (used)** | 63% | **92%** | 0.76 | **99%** | **1,243** |
+
+- The reranker is what makes hybrid search pay off: plain RRF fusion is *worse* than vector search alone (83% vs 88% Hit@4) because the weak keyword ranking gets equal weight; reranking lifts it to 92%.
+- Reranking 15 instead of 30 candidates per company cut retrieval latency by 45% with the same Hit@4.
+- Caveat: questions were written to paraphrase the filings, which penalizes keyword search; analysts typing exact terms ("Value-at-Risk") would favor it more.
+
+**Answers** (39 questions, answered by `openai/gpt-oss-120b`, judged by `qwen/qwen3.8-27b`; [full results](evals/results/answers_baseline.md)):
+
+| Metric | Value |
+|---|---|
+| Faithfulness (claims supported by the cited sources) | **96%** |
+| Correctness vs reference answer | 88% |
+| Answers with citations | **100%** |
+| False refusals ("not covered" when it was) | **0%** |
+| Unanswerable questions correctly refused | 90% |
+| Average latency, end to end | 2.4 s |
+
+| Question type | n | Faithfulness | Correctness |
+|---|---|---|---|
+| Single company | 19 | 98% | **97%** |
+| Two-company comparison | 10 | 93% | **70%** |
+
+**Known weakness: comparison questions.** The judge's notes show two failure modes: one company's side left out (with 4 sources, each company gets only 2 passages), and facts attributed to the wrong company or misquoted when passages from two companies sit side by side. Planned fixes: more passages per company for comparisons, and sources grouped by company in the prompt. (10 questions is a small sample: each moves the score 5–10 points.)
+
+### Corpus and latency
 
 **Corpus:** 50 companies' latest 10-K filings across tech, finance, healthcare, consumer, industrials, energy and telecom. 45 parse fully; 5 are partial (one section missing). `GET /health` shows the current chunk count.
 
-**Latency** through the API, models warm, for the Apple/Dell question above:
+**Latency breakdown** through the API on Day 2 (Gemini, 30 rerank candidates), models warm, for the Apple/Dell question above. With Groq and 15 rerank candidates, the average over the evaluation set is **2.4 s** end to end.
 
 | Stage | Time |
 |---|---|
@@ -60,6 +102,9 @@ Real filings and real environments broke the naive approach in several places:
 - **Company names drowning the topic.** In a comparison question, searching Dell's filing for "Apple and Dell supply-chain risks" ranked chunks by how often they mention "Dell". Each company is now searched with the topic only ("supply-chain risks"), and results are interleaved so every company gets evidence. A regression test covers this.
 - **Locked-down Windows machine.** Device Guard blocked psycopg's compiled driver and `pip.exe`. The project uses `pg8000`, a pure-Python Postgres driver, and runs tools via `python -m`.
 - **Model availability.** Some Gemini models returned 503 (overloaded) or 404 (retired) on the free tier. `python -m app.llm --probe` tests each model, and the client falls back to backup models on 429/503 while failing fast on real errors such as a bad model name.
+- **Staying on free tiers.** Mid-project, Gemini's free tier was withdrawn for the project (403 on every model). The OpenAI-compatible client made switching to Groq a configuration change. Work is spread across three Groq models (answers, question writing, judging) because each has its own daily token quota, and every evaluation script saves progress per question so a quota stop loses nothing.
+- **A judge you can trust.** The judge is a different model family from the answer model, so it isn't grading its own work. Early runs silently mixed two judges (a fallback kicked in when the main judge hit a 1,000-output-token-per-minute cap); the judge now has a capped output and no fallback, each result records which model judged it, and `--rejudge` re-scores saved answers with one judge without regenerating them. The thinking model used as judge returned empty replies on long comparison prompts (its private reasoning used up the output cap), fixed by turning its reasoning off for judging.
+- **Measuring the right thing.** The first run reported only 50% of answers cited. The answers were cited; gpt-oss writes `【3†L13-L17】` instead of `[3]`. Citations are now normalized to `[n]`, which also cleans up the answers users see. Citation rate: 100%.
 
 ## Setup
 
@@ -89,17 +134,38 @@ python -m ingest.embed_load --reset                                  # embed + l
 ## Ask questions (Day 2)
 
 ```bash
-python -m app.llm --probe                # which Gemini models respond for your key
+python -m app.llm --probe                # which models respond for your key
 python -m app.ask "What supply-chain risks do Apple and Dell report?" --show-sources
 python -m uvicorn app.api:app --reload   # then open http://127.0.0.1:8000/docs
 ```
 
-Pick the main and backup models in `.env`:
+Pick the provider and models in `.env` (Groq shown; Gemini works the same way with `LLM_PROVIDER=gemini`):
 
 ```
-LLM_MODEL=gemini-3.5-flash-lite
-LLM_FALLBACK_MODELS=gemini-3.1-flash-lite,gemini-3.1-flash-lite-preview
+LLM_PROVIDER=groq
+LLM_MODEL=openai/gpt-oss-120b
+LLM_FALLBACK_MODELS=openai/gpt-oss-20b
+TOP_K=4
+CANDIDATES_PER_SEARCH=15
 ```
+
+## Evaluate (Day 3)
+
+```bash
+python -m evals.generate              # ~100 questions: 70 single-company, 20 comparison, 10 unanswerable
+python -m evals.generate --show       # review them; delete weak ones from evals/questions.jsonl
+python -m evals.retrieval_eval        # no LLM calls: compares vector / keyword / hybrid / hybrid + rerank
+python -m evals.answer_eval           # full pipeline + LLM judge (2 calls per question; resumable)
+python -m evals.answer_eval --types compare --limit 10   # a subset by question type
+python -m evals.answer_eval --rejudge # re-score saved answers with the current judge
+```
+
+Evaluation models, in `.env`: `EVAL_GEN_MODEL=openai/gpt-oss-20b`, `EVAL_JUDGE_MODEL=qwen/qwen3.8-27b`, `EVAL_CALL_INTERVAL_S=30` (stays under Groq's free-tier per-minute limits).
+
+- **Question set** (`evals/questions.jsonl`): each question is written by an LLM from a sampled passage, so the passage it came from is the known right answer ("gold"). Comparison questions use two similar passages from different companies. Unanswerable questions are hand-written (companies not in the corpus, or information a 10-K doesn't contain).
+- **Retrieval metrics**: Hit@k (gold passage in top k), MRR, section hit (right company and section), and the reranker's ceiling (gold passage among its candidates at all).
+- **Answer metrics** (LLM judge): faithfulness (share of claims supported by the cited sources), correctness against the reference answer, citation rate, false refusals, and correct refusals on unanswerable questions.
+- Results are written to `evals/results/*.md`. Answer runs are cached per question in `evals/cache/`, so a run stopped by a daily quota continues where it left off.
 
 ### API
 
@@ -122,6 +188,9 @@ LLM_FALLBACK_MODELS=gemini-3.1-flash-lite,gemini-3.1-flash-lite-preview
 | Answering | `app/rag.py` | Numbered-source prompt; the model must cite `[n]` and say when the filings don't cover the question |
 | LLM client | `app/llm.py` | Gemini or Groq through one OpenAI-compatible client; model probe and fallback |
 | API | `app/api.py` | FastAPI service with input validation and warm-loaded models |
+| Eval set | `evals/generate.py` | Samples passages across companies and sections, batches them into few LLM calls, resumable |
+| Retrieval eval | `evals/retrieval_eval.py` | Hit@k, MRR, section hit, reranker ceiling per retrieval mode |
+| Answer eval | `evals/answer_eval.py` | Runs the full pipeline and an LLM judge; faithfulness, correctness, refusals |
 
 ## Tests
 
