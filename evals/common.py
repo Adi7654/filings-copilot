@@ -26,6 +26,11 @@ EVAL_FALLBACK_MODELS = [m.strip() for m in os.getenv("EVAL_FALLBACK_MODELS", "")
     or LLM_FALLBACK_MODELS
 # Seconds between LLM calls, to stay under per-minute limits (15 requests/min -> 4 s).
 EVAL_CALL_INTERVAL_S = float(os.getenv("EVAL_CALL_INTERVAL_S", "4"))
+# Cap on the judge's reply length. Groq's free tier limits some models (e.g. Qwen) to 1,000 output
+# tokens per minute, and rejects any request that *might* exceed it.
+EVAL_JUDGE_MAX_TOKENS = int(os.getenv("EVAL_JUDGE_MAX_TOKENS", "900"))
+# Judge fallbacks. Empty by default: one consistent judge matters more than finishing in one go.
+EVAL_JUDGE_FALLBACK_MODELS = [m.strip() for m in os.getenv("EVAL_JUDGE_FALLBACK_MODELS", "").split(",") if m.strip()]
 
 
 def company_name(ticker: str) -> str:
@@ -69,17 +74,26 @@ def parse_json(text: str) -> dict:
         return json.loads(text[start:end + 1])
 
 
-def json_chat(system: str, user: str, model: str) -> dict:
-    """Paced LLM call that must return a JSON object; one retry if the JSON is malformed."""
+class BadJSONError(ValueError):
+    """The model returned unparseable JSON twice for the same request."""
+
+
+def json_chat(system: str, user: str, model: str, max_tokens: int | None = None,
+              fallbacks: list[str] | None = None) -> dict:
+    """Paced LLM call that must return a JSON object; one retry if the JSON is malformed.
+
+    The returned dict has "_model": the model that actually answered (a fallback may have).
+    """
     messages = [{"role": "system", "content": system}, {"role": "user", "content": user}]
     for attempt in range(2):
         pace()
-        reply = llm.chat(messages, model=model, temperature=0.2, fallbacks=EVAL_FALLBACK_MODELS, json_mode=True)
+        reply = llm.chat(messages, model=model, temperature=0.2, json_mode=True, max_tokens=max_tokens,
+                         fallbacks=EVAL_FALLBACK_MODELS if fallbacks is None else fallbacks)
         try:
-            return parse_json(reply.text)
+            return {**parse_json(reply.text), "_model": reply.model}
         except (json.JSONDecodeError, ValueError):
             if attempt == 1:
-                raise
+                raise BadJSONError(f"{reply.model} returned invalid JSON twice: {reply.text[:150]!r}")
             print("  (malformed JSON from model, retrying once)", file=sys.stderr)
     raise AssertionError("unreachable")
 

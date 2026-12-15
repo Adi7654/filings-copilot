@@ -13,16 +13,23 @@ can stop (e.g. daily quota) and resume; use --tag to keep separate runs (e.g. af
 Usage:
     python -m evals.answer_eval --limit 20        # quick look at 20 questions
     python -m evals.answer_eval                   # all questions
+    python -m evals.answer_eval --types compare   # only comparison questions
     python -m evals.answer_eval --summary-only    # re-print the summary from the cache
+    python -m evals.answer_eval --rejudge         # re-score saved answers with the current judge
+                                                  # (no new answers generated)
 """
 import argparse
 from datetime import datetime
 
-from app.rag import answer
+import json
+
+from app.rag import answer, cited_numbers, normalize_citations
 from app.retrieval import embedder, reranker
 from app.settings import LLM_MODEL, TOP_K
-from evals.common import (CACHE_DIR, EVAL_JUDGE_MODEL, QUESTIONS_PATH, RESULTS_DIR, append_jsonl, json_chat,
-                          pace, read_jsonl, stopped_early)
+from evals.common import (CACHE_DIR, BadJSONError, EVAL_JUDGE_FALLBACK_MODELS, EVAL_JUDGE_MAX_TOKENS, EVAL_JUDGE_MODEL,
+                          QUESTIONS_PATH, RESULTS_DIR, append_jsonl, json_chat, pace, read_jsonl,
+                          stopped_early)
+from ingest.db import connect
 from evals.metrics import answer_scores, average, markdown_table, pct
 
 JUDGE_SYSTEM = "You are a strict, careful evaluator of answers produced by a RAG system over SEC 10-K filings."
@@ -63,15 +70,16 @@ def judge(q: dict, result: dict) -> dict:
         answer=result["answer"],
         unanswerable_rule=UNANSWERABLE_RULE if q["type"] == "unanswerable" else "",
     )
-    return json_chat(JUDGE_SYSTEM, prompt, EVAL_JUDGE_MODEL)
+    return json_chat(JUDGE_SYSTEM, prompt, EVAL_JUDGE_MODEL, max_tokens=EVAL_JUDGE_MAX_TOKENS,
+                     fallbacks=EVAL_JUDGE_FALLBACK_MODELS)
 
 
-def run(cache_path, limit: int | None, k: int) -> None:
+def run(cache_path, limit: int | None, k: int, types: list[str] | None = None) -> None:
     questions = read_jsonl(QUESTIONS_PATH)
     if not questions:
         raise SystemExit("No questions yet. Run: python -m evals.generate")
     done = {r["id"] for r in read_jsonl(cache_path)}
-    todo = [q for q in questions if q["id"] not in done][: limit or None]
+    todo = [q for q in questions if q["id"] not in done and (not types or q["type"] in types)][: limit or None]
     print(f"{len(done)} already evaluated, {len(todo)} to go | answer model {LLM_MODEL} | "
           f"judge {EVAL_JUDGE_MODEL}\n")
     if not todo:
@@ -83,6 +91,9 @@ def run(cache_path, limit: int | None, k: int) -> None:
             result = answer(q["question"], k=k, include_content=True,
                             embed_model=embed_model, rerank_model=rerank_model)
             verdict = judge(q, result)
+        except BadJSONError as e:
+            print(f"  [{i}/{len(todo)}] {q['id']} skipped ({e}); it will be retried on the next run")
+            continue
         except RuntimeError as e:
             stopped_early(e)
             break
@@ -93,11 +104,70 @@ def run(cache_path, limit: int | None, k: int) -> None:
             "sources": [{"n": s["n"], "chunk_id": s["chunk_id"], "label": s["label"], "cited": s["cited"]}
                         for s in result["sources"]],
             "gold_chunks": q["gold_chunks"], "judge": verdict, "scores": scores,
-            "model": result["model"], "judge_model": EVAL_JUDGE_MODEL,
+            "model": result["model"], "judge_model": verdict.pop("_model", EVAL_JUDGE_MODEL),
             "usage": result["usage"], "timings_ms": result["timings_ms"],
         })
         brief = ", ".join(f"{key} {v:.2f}" for key, v in scores.items())
         print(f"  [{i}/{len(todo)}] {q['id']} {brief}")
+
+
+def rejudge(cache_path) -> None:
+    """Re-score saved answers with the current judge, without generating new answers.
+
+    Used when the judge changes (or a fallback judged some answers), so every answer is graded
+    by the same model. Source texts are re-read from the database by chunk id.
+    """
+    rows = read_jsonl(cache_path)
+    questions = {q["id"]: q for q in read_jsonl(QUESTIONS_PATH)}
+
+    # 1. Re-check citations on every saved answer (text only, no LLM calls), so answers saved
+    #    before a citation-format fix are counted correctly.
+    fixed = 0
+    for r in rows:
+        text = normalize_citations(r["answer"])
+        cited = cited_numbers(text, len(r["sources"]))
+        if text != r["answer"]:
+            fixed += 1
+        r["answer"] = text
+        for src in r["sources"]:
+            src["cited"] = src["n"] in cited
+        if "cited" in r.get("scores", {}):
+            r["scores"]["cited"] = float(bool(cited))
+    cache_path.write_text("".join(json.dumps(x, ensure_ascii=False) + "\n" for x in rows), encoding="utf-8")
+    print(f"Citations re-checked on {len(rows)} saved answers ({fixed} rewritten to [n] style).")
+
+    # 2. Re-judge answers that a different judge scored.
+    todo = [r for r in rows if r.get("judge_model") != EVAL_JUDGE_MODEL]
+    print(f"{len(todo)} to re-judge with {EVAL_JUDGE_MODEL}\n")
+    if not todo:
+        return
+    conn = connect()
+    try:
+        cur = conn.cursor()
+        for i, r in enumerate(todo, 1):
+            ids = [s["chunk_id"] for s in r["sources"]]
+            cur.execute(f"SELECT chunk_id, content FROM chunks WHERE chunk_id IN ({', '.join(['%s'] * len(ids))})", ids)
+            content = dict(cur.fetchall())
+            text = normalize_citations(r["answer"])
+            cited = cited_numbers(text, len(r["sources"]))
+            sources = [{**s, "cited": s["n"] in cited, "content": content.get(s["chunk_id"], "")} for s in r["sources"]]
+            try:
+                verdict = judge(questions[r["id"]], {"answer": text, "sources": sources})
+            except BadJSONError as e:
+                print(f"  [{i}/{len(todo)}] {r['id']} skipped ({e}); it will be retried on the next run")
+                continue
+            except RuntimeError as e:
+                stopped_early(e)
+                break
+            r.update(answer=text, judge_model=verdict.pop("_model", EVAL_JUDGE_MODEL), judge=verdict,
+                     sources=[{k: v for k, v in s.items() if k != "content"} for s in sources],
+                     scores=answer_scores(verdict, r["type"], text, len(cited)))
+            # Rewrite the whole cache after each answer, so stopping midway loses nothing.
+            cache_path.write_text("".join(json.dumps(x, ensure_ascii=False) + "\n" for x in rows), encoding="utf-8")
+            brief = ", ".join(f"{key} {v:.2f}" for key, v in r["scores"].items())
+            print(f"  [{i}/{len(todo)}] {r['id']} {brief}")
+    finally:
+        conn.close()
 
 
 def summarize(cache_path, tag: str) -> str:
@@ -131,9 +201,11 @@ def summarize(cache_path, tag: str) -> str:
             by_type.append([qtype, len(sub), pct(s["faithfulness"]), pct(s["correctness"])])
     worst = sorted(ans, key=lambda r: (r["scores"]["correctness"], r["scores"]["faithfulness"]))[:5]
     models = sorted({r["model"] for r in rows if r.get("model")})
+    judges = sorted({r["judge_model"] for r in rows if r.get("judge_model")})
     md = [f"# Answer evaluation ({tag})",
           f"{len(rows)} questions ({len(ans)} answerable, {len(una)} unanswerable). "
-          f"Answer model: {', '.join(models)}. Judge: {rows[0]['judge_model']}. "
+          f"Answer model: {', '.join(models)}. Judge: {', '.join(judges)}"
+          f"{' (MIXED: run --rejudge for one consistent judge)' if len(judges) > 1 else ''}. "
           f"Updated {datetime.now().isoformat(timespec='minutes')}.", "",
           markdown_table(["Metric", "Value"], table), "",
           markdown_table(["Question type", "n", "Faithfulness", "Correctness"], by_type), "",
@@ -148,15 +220,20 @@ def summarize(cache_path, tag: str) -> str:
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--limit", type=int, help="evaluate at most this many new questions")
+    ap.add_argument("--types", nargs="*", choices=["single", "compare", "unanswerable"],
+                    help="only these question types, e.g. --types compare")
     ap.add_argument("--k", type=int, default=TOP_K)
     ap.add_argument("--tag", default="baseline", help="name of this run (separate cache + summary)")
     ap.add_argument("--summary-only", action="store_true")
+    ap.add_argument("--rejudge", action="store_true", help="re-score saved answers with the current judge")
     a = ap.parse_args()
 
     cache = CACHE_DIR / f"answers_{a.tag}.jsonl"
-    if not a.summary_only:
-        run(cache, a.limit, a.k)
+    if a.rejudge:
+        rejudge(cache)
+    elif not a.summary_only:
+        run(cache, a.limit, a.k, a.types)
     md = summarize(cache, a.tag)
-    (RESULTS_DIR / f"answers_{a.tag}.md").write_text(md)
+    (RESULTS_DIR / f"answers_{a.tag}.md").write_text(md, encoding="utf-8")
     print("\n" + md)
     print(f"Saved: evals/results/answers_{a.tag}.md")

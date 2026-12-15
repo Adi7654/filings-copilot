@@ -94,8 +94,8 @@ if __name__ == "__main__":
 
     report = evaluate(a.modes, a.candidates, a.k)
     suffix = f"_{a.tag}" if a.tag else ""
-    (RESULTS_DIR / f"retrieval{suffix}.json").write_text(json.dumps(report, indent=1))
+    (RESULTS_DIR / f"retrieval{suffix}.json").write_text(json.dumps(report, indent=1), encoding="utf-8")
     md = write_summary(report)
-    (RESULTS_DIR / f"retrieval{suffix}.md").write_text(md)
+    (RESULTS_DIR / f"retrieval{suffix}.md").write_text(md, encoding="utf-8")
     print("\n" + md)
     print(f"Saved: evals/results/retrieval{suffix}.md (summary) and .json (per question)")
